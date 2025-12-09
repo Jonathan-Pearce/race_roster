@@ -1,0 +1,1001 @@
+advertising,age,bib,chipTime,division,divisionPlace,fromCity,genderPlace,genderSexId,gunTime,hasAward,id,initials,name,overallPace,overallPlace,segmentSplitTime706457
+#,98,7,31:21,,,,1 / 0,Male,31:21,True,ydyph7nk7wn26fw5,JO,Jack Ofarrell,03:08 ,1,15:54
+#,30,2508,31:31,,,ABRAM VILLAGE,2 / 0,Male,31:32,True,5df4ddm9x7ejagsc,AC,Alex Cyr,03:09 ,2,15:52
+#,24,2500,31:51,,,TORONTO,3 / 0,Male,31:51,True,4pja94azuk96k6c7,DR,Daniel Rosen,03:11 ,3,15:53
+#,40,170,32:17,,,TORONTO,4 / 0,Male,32:19,True,3vaykgm4jkdewxrk,DM,Danny Morin,03:13 ,4,16:10
+#,26,2505,32:42,,,COLTS NECK,5 / 0,Male,32:44,True,9pemzp7qxynguxsx,JB,Jordan Brannan,03:16 ,5,15:55
+#,33,8,32:43,M30 - 39,1,,6 / 0,Male,32:44,True,h2ccdgabapsysesv,SG,Saed Griffith,03:16 ,6,16:08
+#,33,4,33:12,M30 - 39,2,,7 / 0,Male,33:13,True,skz6q5trch2meu5k,KM,Kieran McDonald,03:19 ,7,16:09
+#,29,2,33:27,M20 - 29,1,,8 / 0,Male,33:29,True,eqkdbdm2h6afqmje,PS,Parker Simon,03:20 ,8,16:34
+#,35,1,33:31,M30 - 39,3,,9 / 0,Male,33:31,True,a3evgrzcma23xeq9,MM,Mathieu Moor,03:21 ,9,
+#,26,247,33:41,M20 - 29,2,ELLIOT LAKE,10 / 0,Male,33:44,True,nwbp77yjb7tuxmbj,JT,Jacques Tiessen,03:22 ,10,16:33
+#,29,255,34:02,M20 - 29,3,TORONTO,11 / 0,Male,34:06,True,srhjpm3ntrzgqw54,DV,Derek Vink,03:24 ,11,16:50
+#,31,215,34:08,M30 - 39,4,TORONTO,12 / 0,Male,34:09,False,xr6urac6ekfker3k,BS,Ben Savill,03:24 ,12,16:46
+#,37,9,34:17,M30 - 39,5,,13 / 0,Male,34:19,False,zt3pa3qwjywdgr94,AL,Arkanjelo Loboi,03:25 ,13,16:37
+#,26,234,34:29,M20 - 29,4,TORONTO,14 / 0,Male,34:33,False,2varpkan7k42h7dt,JS,Jack Spurr,03:26 ,14,17:01
+#,29,48,34:30,M20 - 29,5,TORONTO,15 / 0,Male,34:32,False,hwa9rt55fz3dspn7,AC,Andrew Chew,03:26 ,15,17:16
+#,25,25,34:35,M20 - 29,6,TORONTO,16 / 0,Male,34:40,False,cfaur5dszu56rvvm,MB,Mason Biswas,03:27 ,16,17:13
+#,43,2534,34:37,,,TORONTO,17 / 0,Male,34:40,True,7ptvst23sdj3cdux,CM,Cesar Moreno Quiroz,03:27 ,17,17:13
+#,31,105,34:43,M30 - 39,6,TORONTO,18 / 0,Male,34:47,False,tw3qrb7zwpwt46v9,EJ,Ethan Johnson-Skinner,03:28 ,18,17:09
+#,31,182,34:44,M30 - 39,7,TORONTO,19 / 0,Male,34:48,False,rqap7hw6be3fgsye,TP,Tommy Padden,03:28 ,19,17:19
+#,38,34,34:50,M30 - 39,8,OTTAWA,20 / 0,Male,34:53,False,qutmpevm9vvgjwbu,RB,Ryan Burke,03:28 ,20,17:18
+#,32,236,35:00,M30 - 39,9,TORONTO,21 / 0,Male,35:03,False,5mnpgs3rnqezesbf,JS,Jonathan Suckling,03:29 ,21,17:16
+#,29,152,35:39,M20 - 29,7,ORO STATION,22 / 0,Male,35:42,False,fd49wuf9y3rzkga9,TM,Tristan Markov,03:33 ,22,17:38
+#,33,158,35:40,M30 - 39,10,BEAMSVILLE,23 / 0,Male,35:46,False,57dxsfet2b9vsy5f,KM,Kadeem McPherson,03:33 ,23,17:50
+#,27,268,35:41,M20 - 29,8,MARKHAM,24 / 0,Male,35:43,False,q3e655uegaukbq5f,YW,Yik Ho Wong,03:34 ,24,17:40
+#,35,79,35:46,M30 - 39,11,WATERLOO,25 / 0,Male,35:50,False,pe4qczbwjjq7j5kv,JG,Jonathan Gascho,03:34 ,25,17:20
+#,42,115,35:47,,,WATERLOO,26 / 0,Male,35:53,True,pjjb3fc3f6d6d579,MK,Matt King,03:34 ,26,17:53
+#,32,16,35:52,M30 - 39,12,SCARBOROUGH,27 / 0,Male,36:08,False,ptssv2n6x26mx4t2,CA,Curtis Anderson,03:35 ,27,17:41
+#,24,270,35:54,M20 - 29,9,INNISFIL,28 / 0,Male,35:58,False,j3cevhekeyvba93q,NW,Nicolas Woodcock,03:35 ,28,17:51
+#,41,2545,35:57,,,TORONTO,29 / 0,Male,35:58,True,gxtht2755a2tsnge,KS,Kyle Sharp,03:35 ,29,17:42
+#,31,21,36:07,M30 - 39,13,TORONTO,30 / 0,Male,36:12,False,rvsky5dmyqnm2363,SB,Sam Baxter,03:36 ,30,17:57
+#,28,28,36:09,M20 - 29,10,PORT PERRY,31 / 0,Male,36:14,False,vzkehs4g59ksvkyc,PB,Parker Boudreau,03:36 ,31,18:04
+#,32,5008,36:22,,,,1 / 0,Female,36:23,True,e4fravp5zcaht4xs,BL,Bridget Leon,03:38 ,32,18:15
+#,32,27,36:23,M30 - 39,14,TORONTO,32 / 0,Male,36:31,False,wgdmpu2grzf9mspj,RB,Robert Both,03:38 ,33,18:06
+#,23,119,36:32,M20 - 29,11,MISSISSAUGA,33 / 0,Male,36:40,False,sg4wkqqnr422b7pa,JL,Justin Lai,03:39 ,34,18:27
+#,45,54,36:34,M40 - 49,1,TORONTO,34 / 0,Male,36:36,True,vyepw6d3uz4evxaq,FC,Flavio Costa,03:39 ,35,18:10
+#,28,68,36:39,M20 - 29,12,TORONTO,35 / 0,Male,36:42,False,w6qg4dymcue9zr4z,RE,Rory Elliott,03:39 ,36,18:15
+#,33,219,36:41,M30 - 39,15,SIXMILEBRIDGE,36 / 0,Male,36:45,False,3ray25dtzn62csdq,PS,Pa Sheehan,03:40 ,37,18:28
+#,36,2555,36:41,M30 - 39,16,TORONTO,37 / 0,Male,36:46,False,b6rnuqyefvaakex9,VY,Vin Y,03:40 ,38,18:31
+#,37,232,36:51,M30 - 39,17,HALIFAX,38 / 0,Male,36:57,False,vb5xf6saywkcec53,LS,Lucas Socio,03:41 ,39,18:26
+#,41,196,36:53,M40 - 49,2,TORONTO,39 / 0,Male,36:57,True,s43x3rw2m4wgmryx,CP,Colm Prunty,03:41 ,40,18:29
+#,25,258,36:53,M20 - 29,13,TORONTO,40 / 0,Male,37:16,False,zn9xdsm32dutkp9j,MZ,Mengyuxin Zhang,03:41 ,41,18:29
+#,23,192,36:54,M20 - 29,14,NEW LOWELL,41 / 0,Male,36:57,False,t7yru9pkwv4xup74,RP,Ryan Poitras,03:41 ,42,18:37
+#,30,5007,36:59,,,,2 / 0,Female,37:01,True,mpprtranxtxv5tfn,RB,Rachel Bowick,03:41 ,43,18:26
+#,25,262,37:02,M20 - 29,15,TORONTO,42 / 0,Male,37:17,False,hrpdgu72gbjq77uw,HW,Hayden West,03:42 ,44,18:44
+#,35,62,37:05,M30 - 39,18,OTTAWA,43 / 0,Male,37:10,False,3g2asaz5tcx2fecs,JD,Jean-Francois Desjardins,03:42 ,45,17:59
+#,50,206,37:05,M50 - 59,1,TORONTO,44 / 0,Male,37:08,True,w26p57a9bdkj6c44,BR,Bryan Rusche,03:42 ,46,18:15
+#,34,276,37:05,M30 - 39,19,TORONTO,45 / 0,Male,37:13,False,qxmvubx4bwz3gwdc,SY,Steven Yee,03:42 ,47,18:31
+#,26,279,37:06,M20 - 29,16,TORONTO,46 / 0,Male,37:24,False,tm5hqfbnb5aqu3un,WY,William Younie,03:42 ,48,18:47
+#,42,197,37:08,M40 - 49,3,HALTON HILLS,47 / 0,Male,37:11,True,mv29ehrfmubcaxdf,FQ,Fabiano Quetz,03:42 ,49,18:39
+#,31,188,37:11,M30 - 39,20,TORONTO,48 / 0,Male,37:16,False,mwaxwwedge9vydk6,DP,Daniel Pham,03:43 ,50,18:49
+#,24,29,37:14,M20 - 29,17,BOWMANVILLE,49 / 0,Male,37:34,False,4udxdk9xasu69fbv,MB,Max Bousada,03:43 ,51,19:01
+#,26,1338,37:19,M20 - 29,18,KITCHENER,50 / 0,Male,37:28,False,jc6a63q7euw6jzkn,AM,Avery Martin,03:43 ,52,18:56
+#,33,53,37:28,M30 - 39,21,TORONTO,51 / 0,Male,37:35,False,fjrtvc2vcj4uhgtz,TC,Thomas Constantin,03:44 ,53,18:55
+#,30,94,37:36,M30 - 39,22,AJAX,52 / 0,Male,37:43,False,myphnaafkygxgazp,MH,Marshall Heron,03:45 ,54,18:51
+#,41,96,37:41,M40 - 49,4,TORONTO,53 / 0,Male,37:49,False,wssrhym6gts36637,AH,Andrew Higgs,03:46 ,55,18:57
+#,49,203,37:44,M40 - 49,5,TORONTO,54 / 0,Male,37:50,False,pc4wntjrazptcds9,JR,James Ritchie,03:46 ,56,18:39
+#,38,72,37:47,M30 - 39,23,LINCOLN,55 / 0,Male,38:02,False,hgv37unqud4jbbga,VF,Val Andrei Fajardo,03:46 ,57,18:58
+#,34,39,37:48,M30 - 39,24,TORONTO,56 / 0,Male,37:53,False,xmfkqyeamh2bhncx,BC,Brett Cameron,03:46 ,58,18:56
+#,28,109,37:49,M20 - 29,19,ETOBICOKE,57 / 0,Male,38:09,False,ycu7atxad3se6qvb,WK,Willem Kaufmann,03:46 ,59,19:05
+#,32,209,37:50,M30 - 39,25,TORONTO,58 / 0,Male,37:56,False,zjvrcp2gxny77upx,BS,Bachirou Salao,03:46 ,60,18:56
+#,36,230,37:55,M30 - 39,26,TORONTO,59 / 0,Male,37:59,False,67ru7ghw4fe7uw9p,MS,Matthew Smith,03:47 ,61,18:39
+#,44,114,37:57,M40 - 49,6,BARRIE,60 / 0,Male,38:06,False,xabeqc5pnerwun5w,MK,Matthew Kerry,03:47 ,62,19:10
+#,33,5003,38:03,,,,3 / 0,Female,38:05,True,pady2s7fsn9xu792,MT,Meghan Tait,03:48 ,63,19:00
+#,30,15,38:05,M30 - 39,27,TORONTO,61 / 0,Male,38:08,False,p9cbaauq9uzht3qh,XA,Xavier Ali,03:48 ,64,18:58
+#,35,169,38:05,M30 - 39,28,TORONTO,62 / 0,Male,38:19,False,aw3fkpfhst4bzceh,JM,Julian Morgan,03:48 ,65,18:47
+#,51,195,38:12,M50 - 59,2,TORONTO,63 / 0,Male,38:17,True,444cwvzx3vtdpms5,CP,Cullen Price,03:49 ,66,18:55
+#,44,811,38:15,M40 - 49,7,TORONTO,64 / 0,Male,38:31,False,ss2vzvbv2gxmf4j5,RM,Rodrigo Mier,03:49 ,67,19:10
+#,31,266,38:22,M30 - 39,29,TORONTO,65 / 0,Male,38:36,False,6hxahtmetx24bwku,GW,Gabriel Wolofsky,03:50 ,68,18:58
+#,34,97,38:23,M30 - 39,30,EAST YORK,66 / 0,Male,38:33,False,v4yfce3asw6rjxfm,KH,Kennedy Hindley,03:50 ,69,19:17
+#,23,207,38:23,M20 - 29,20,VANCOUVER,67 / 0,Male,38:30,False,3da4rray6z7jdt7q,JR,Jack Rutledge,03:50 ,70,18:58
+#,40,55,38:23,M40 - 49,8,TORONTO,68 / 0,Male,38:35,False,4enzsdppaw2v4nam,CC,Christopher Coupin,03:50 ,71,19:18
+#,28,91,38:24,M20 - 29,21,WEXFORD,69 / 0,Male,38:27,False,2nvtnpq2xh3bqgk5,CH,Cathal Hayes,03:50 ,72,18:38
+#,35,103,38:31,M30 - 39,31,TORONTO,70 / 0,Male,38:48,False,xvsvrw6ppxc7h3ud,JJ,Jaehyeok Jang,03:51 ,73,19:10
+#,26,273,38:31,M20 - 29,22,TORONTO,71 / 0,Male,38:43,False,9qkhb3e7fd3a6duw,ZY,Zicheng Yan,03:51 ,74,18:57
+#,32,2533,38:39,M30 - 39,32,TORONTO,72 / 0,Male,38:54,False,9kyryqmdz5agm2qz,JM,Jason Moodey,03:51 ,75,19:16
+#,35,235,38:42,M30 - 39,33,TORONTO,73 / 0,Male,39:00,False,976a2f3zmwnkebp6,KS,Ken Stapon,03:52 ,76,19:34
+#,32,189,38:44,M30 - 39,34,TORONTO,74 / 0,Male,38:58,False,umr7np7uhbykxngs,VP,Vishal Piryani,03:52 ,77,19:03
+#,26,264,38:47,,,HAMILTON,4 / 0,Female,38:52,True,xrustakzmwt4fm2j,JW,Janelle Wiebe,03:52 ,78,19:03
+#,33,106,38:49,M30 - 39,35,TORONTO,75 / 0,Male,39:05,False,mt2yr6pv7usrggsh,CJ,Corbin Johnston,03:52 ,79,19:43
+#,24,125,38:49,M20 - 29,23,MISSISSAUGA,76 / 0,Male,38:56,False,x9699eeq3s4bf2ra,JL,Joshua Lawrence,03:52 ,80,19:40
+#,30,95,38:51,,,TORONTO,5 / 0,Female,39:08,True,6vpd6tsps4pebk27,QH,Quinlan Hickey,03:53 ,81,19:37
+#,28,221,38:53,M20 - 29,24,SCARBOROUGH,77 / 0,Male,39:06,False,qhd99rzqb2wr9qe7,AS,Akram Sherif,03:53 ,82,20:02
+#,27,191,38:55,M20 - 29,25,MISSISSAUGA,78 / 0,Male,39:02,False,5d79xmvyuuw4zskx,TP,Tyler Playter,03:53 ,83,19:19
+#,44,199,38:58,M40 - 49,9,TORONTO,79 / 0,Male,39:05,False,7nm5tcydj4uvrbh6,JR,James Renihan,03:53 ,84,19:21
+#,24,63,39:02,M20 - 29,26,MARKHAM,80 / 0,Male,39:05,False,9ecana5s2ruvzakq,JD,Jonray Diamante,03:54 ,85,20:13
+#,25,274,39:04,M20 - 29,27,WHITCHURCH-STOUFFVILLE,81 / 0,Male,39:17,False,gksb3f75knajuybe,DY,Damon Ye,03:54 ,86,20:00
+#,17,59,39:10,M1 - 19,1,UXBRIDGE,82 / 0,Male,39:18,True,mnfscakq79tuz4e9,AC,Aiden Czmorek,03:54 ,87,19:37
+#,28,269,39:11,M20 - 29,28,MARKHAM,83 / 0,Male,39:23,False,s4wgdjwzbsgk75th,RW,Ryan Wong,03:55 ,88,19:48
+#,38,66,39:12,M30 - 39,36,TORONTO,84 / 0,Male,39:21,False,tqtw45akfsas9wzx,ME,Michael Edwards,03:55 ,89,19:36
+#,38,223,39:12,M30 - 39,37,VAUGHAN,85 / 0,Male,39:35,False,hrm6jzeuy4jx9fn5,RS,Rafael Silva,03:55 ,90,18:56
+#,25,51,39:18,M20 - 29,29,MARKHAM,86 / 0,Male,39:32,False,hzyekckrvvvu4xgb,NC,Noah Chong,03:55 ,91,19:13
+#,39,151,39:21,M30 - 39,38,TORONTO,87 / 0,Male,39:29,False,tcqaxbw692hjftgb,BM,Ben Mark,03:56 ,92,19:40
+#,23,218,39:27,F20 - 29,1,PORT SYDNEY,6 / 0,Female,39:37,True,fxxetytqpauksz2v,FS,Fiona Shearing,03:56 ,93,19:39
+#,37,1365,39:27,M30 - 39,39,TORONTO,88 / 0,Male,39:49,False,vtymzeasv6xkdckk,HS,Harrison Sones,03:56 ,94,19:28
+#,38,229,39:27,F30 - 39,1,OSHAWA,7 / 0,Female,39:42,True,6vefgan2ygfn9hfr,SS,Shannon Sloane,03:56 ,95,19:45
+#,39,2528,39:29,M30 - 39,40,TORONTO,89 / 0,Male,39:47,False,qnvcje4nvqq4g7de,JL,Justin Lem,03:56 ,96,19:48
+#,12,2524,39:31,M1 - 19,2,TORONTO,90 / 0,Male,39:53,True,jh66cmaht5r5m4ge,MK,Matthew Kaplan,03:57 ,97,20:00
+#,28,128,39:31,F20 - 29,2,OTTAWA,8 / 0,Female,39:40,True,z2y9xewuyxv7uthh,DL,Danielle Lee,03:57 ,98,19:47
+#,26,240,39:31,M20 - 29,30,TORONTO,91 / 0,Male,39:47,False,m5pk5rwa3dv2ce3g,JS,Jacob Sykora,03:57 ,99,19:39
+#,26,2542,39:32,M20 - 29,31,KINGSTON,92 / 0,Male,39:44,False,zc7uuehkmxxde4hz,GS,Griffin Sawchuk,03:57 ,100,19:57
+#,31,238,39:33,M30 - 39,41,LONDON,93 / 0,Male,39:51,False,ug25x4jaqrcc5fru,MS,Matthew Svensson,03:57 ,101,19:48
+#,33,126,39:34,M30 - 39,42,KESWICK,94 / 0,Male,39:48,False,jf4s9x9xubz475rw,KL,Kevin Laycraft,03:57 ,102,19:59
+#,33,24,39:34,M30 - 39,43,TORONTO,95 / 0,Male,39:39,False,29ywevzen49hzu6t,SB,Sam Besler,03:57 ,103,19:45
+#,17,2499,39:36,M1 - 19,3,TORONTO,96 / 0,Male,39:55,True,bhuzum57dnbx6s97,LG,Liming Guan,03:57 ,104,19:35
+#,42,251,39:39,M40 - 49,10,TORONTO,97 / 0,Male,39:42,False,3r6bu22m7gexudve,MV,Matt Vatcher,03:57 ,105,19:26
+#,49,2557,39:42,M40 - 49,11,TORONTO,98 / 0,Male,39:51,False,jsckq5j6gjfkjyjm,AY,Andrew Young,03:58 ,106,19:49
+#,32,275,39:42,M30 - 39,44,TORONTO,99 / 0,Male,40:03,False,wzseyud4q32y5b5x,VY,Vincent Ye,03:58 ,107,19:52
+#,24,127,39:43,M20 - 29,32,PORT COQUITLAM,100 / 0,Male,39:58,False,wmhuba7datvre4k2,LL,Lucas Lazzaroni,03:58 ,108,19:59
+#,37,2539,39:47,F30 - 39,2,THETFORD MINES,9 / 0,Female,39:58,True,j4kte6rbykj7qndh,FR,Fannie Royer,03:58 ,109,19:56
+#,21,102,39:47,M20 - 29,33,PORT PERRY,101 / 0,Male,39:57,False,47jwpz2ascxmcqgz,JJ,Jack Jamieson,03:58 ,110,19:39
+#,49,157,39:48,M40 - 49,12,UNIONVILLE,102 / 0,Male,40:03,False,zequmxahnavu7wbb,SM,Steve McDuff,03:58 ,111,19:34
+#,48,463,39:52,M40 - 49,13,TORONTO,103 / 0,Male,40:04,False,53mxcswah9ut7v4c,RK,Rob Kent,03:59 ,112,20:12
+#,30,108,39:53,M30 - 39,45,TORONTO,104 / 0,Male,40:11,False,udddf47a74wkxttp,GK,Graham Kasper,03:59 ,113,19:35
+#,38,42,39:53,M30 - 39,46,TORONTO,105 / 0,Male,40:11,False,7j5n5fky2d4sj52r,PC,Pablo Casuso Valcarce,03:59 ,114,19:41
+#,41,131,39:54,M40 - 49,14,TORONTO,106 / 0,Male,40:05,False,p5duzntmcrbe5gsa,KL,Kenneth Lee,03:59 ,115,19:58
+#,35,168,39:55,M30 - 39,47,TORONTO,107 / 0,Male,40:04,False,uerk9jfbgrq7hxep,ZM,Zachary Morgan,03:59 ,116,19:43
+#,36,177,40:01,M30 - 39,48,TORONTO,108 / 0,Male,40:01,False,szdshzd7fqang4fz,AN,Aaron Niven,04:00 ,117,20:04
+#,39,23,40:02,M30 - 39,49,TORONTO,109 / 0,Male,40:16,False,dywc5dnmkadgvjet,PB,Peter Bentley,04:00 ,118,20:03
+#,20,2526,40:03,M20 - 29,34,MISSISSAUGA,110 / 0,Male,40:13,False,2463jyt7bwufsmzs,AK,Alex Kollmann,04:00 ,119,19:51
+#,43,246,40:04,M40 - 49,15,TORONTO,111 / 0,Male,40:22,False,ga6fkgjyf7fj49dv,FT,Fraser Thomson,04:00 ,120,19:45
+#,47,167,40:05,M40 - 49,16,TORONTO,112 / 0,Male,40:22,False,96pvz74yvk6qyb4p,SM,Stephen Moore,04:00 ,121,20:02
+#,43,271,40:05,M40 - 49,17,OAKVILLE,113 / 0,Male,43:10,False,j3e3neq9bd5wx9zc,MW,Meng Wu,04:00 ,122,19:58
+#,38,32,40:06,M30 - 39,50,TORONTO,114 / 0,Male,40:17,False,ecmbstqh5xuckrfm,GB,Greg Buckley,04:00 ,123,20:05
+#,43,146,40:11,M40 - 49,18,CONCORD,115 / 0,Male,40:21,False,6qnsqbkjjdbghyjr,BM,Bernardo Majano,04:01 ,124,19:45
+#,47,77,40:12,M40 - 49,19,TORONTO,116 / 0,Male,40:20,False,r9r2gfwpsyjag97s,CF,Christian Fortin,04:01 ,125,19:39
+#,34,243,40:13,M30 - 39,51,TORONTO,117 / 0,Male,40:35,False,f94cy6u3kh9bcbgd,CT,Chris Thomas,04:01 ,126,20:12
+#,32,253,40:14,M30 - 39,52,TORONTO,118 / 0,Male,40:34,False,t3swbpupad2chx9w,DV,Dylan Verburg,04:01 ,127,19:56
+#,33,60,40:14,M30 - 39,53,TORONTO,119 / 0,Male,40:24,False,dhu3az4cjzvwcwyu,FD,Filipe De Souza,04:01 ,128,19:42
+#,31,163,40:15,M30 - 39,54,TORONTO,120 / 0,Male,40:35,False,3gcuh4vuuzbsnhbf,DM,Dustin Miller,04:01 ,129,19:41
+#,26,57,40:15,F20 - 29,3,NEWMARKET,10 / 0,Female,40:35,True,hm4yzwaq6ecttwu6,TC,Taylor Cranston,04:01 ,130,19:41
+#,33,161,40:16,F30 - 39,3,TORONTO,11 / 0,Female,40:27,True,khbqps7s2ju9e2wk,EM,Erin Merkley,04:01 ,131,20:04
+#,40,90,40:19,M40 - 49,20,TORONTO,121 / 0,Male,40:30,False,m3eqhxj3zr94dk6z,MH,Marc Hardiejowski,04:01 ,132,20:02
+#,37,173,40:21,M30 - 39,55,RICHMOND HILL,122 / 0,Male,40:31,False,d22xg3c56rnqdjwj,GM,Grant Murray,04:02 ,133,19:52
+#,25,201,40:24,M20 - 29,35,TORONTO,123 / 0,Male,49:44,False,x94m4j9r6tpexw55,AR,Arnold Santiago Rios Tobar,04:02 ,134,20:36
+#,32,477,40:24,M30 - 39,56,TORONTO,124 / 0,Male,43:35,False,j4qrjsakbkutxk3g,JK,Joe Kunkel,04:02 ,135,20:25
+#,42,112,40:24,M40 - 49,21,TORONTO,125 / 0,Male,40:34,False,den5ppza27eur5mw,SK,Sean Kennedy,04:02 ,136,19:56
+#,27,67,40:24,F20 - 29,4,MOUNT ALBERT,12 / 0,Female,40:38,False,ccgqzgkjtm2rb42e,EE,Emily Eikeland,04:02 ,137,20:00
+#,29,176,40:28,M20 - 29,36,WATERLOO,126 / 0,Male,40:40,False,b3xu3e4ky6ysgqxj,CN,Connor Niedbala,04:02 ,138,19:57
+#,29,249,40:32,M20 - 29,37,TORONTO,127 / 0,Male,40:49,False,awv5pvfmycfzy2pv,DT,Derek Tsang,04:03 ,139,20:08
+#,41,5005,40:33,,,,13 / 0,Female,40:35,True,nmum3gyvatfsxbbs,MB,Monica Black,04:03 ,140,20:03
+#,31,76,40:34,M30 - 39,57,VALENCIA,128 / 0,Male,40:53,False,9494ky4evc2r6knx,RF,Reggie Flete,04:03 ,141,20:14
+#,44,356,40:35,M40 - 49,22,TORONTO,129 / 0,Male,44:06,False,t4wvwn9eg7u36ufc,SC,Sean Chambers,04:03 ,142,20:20
+#,36,121,40:37,M30 - 39,58,TORONTO,130 / 0,Male,40:56,False,pek9gqpdczuks7gn,HL,Howard Lau,04:03 ,143,20:25
+#,32,2550,40:38,M30 - 39,59,TORONTO,131 / 0,Male,43:48,False,dazw53yquddpydcy,LT,Luis Trauwitz,04:03 ,144,19:56
+#,15,403,40:41,M1 - 19,4,ETOBICOKE,132 / 0,Male,43:42,False,ngxr3t7wmnfap3zf,JE,Jacob Echevers,04:04 ,145,20:19
+#,30,155,40:48,F30 - 39,4,TORONTO,14 / 0,Female,41:06,False,fwbdvazayydzteed,TM,Tess McDonald,04:04 ,146,20:05
+#,48,120,40:48,M40 - 49,23,TORONTO,133 / 0,Male,41:05,False,u9pva37yrsuyatg7,RL,RÉMy Larochelle,04:04 ,147,20:04
+#,33,135,40:50,M30 - 39,60,TORONTO,134 / 0,Male,41:01,False,pqthnujtesesfjff,JL,Jack Li,04:04 ,148,20:33
+#,30,596,40:51,M30 - 39,61,MISSISSAUGA,135 / 0,Male,41:03,False,xhwkfhaydmhahzc5,AS,Anton Sergeev,04:05 ,149,20:19
+#,17,1272,40:51,M1 - 19,5,TORONTO,136 / 0,Male,41:04,False,zppdm9m6w2zcgh2n,JL,Jacky Liang,04:05 ,150,19:56
+#,22,49,40:56,F20 - 29,5,WATERLOO,15 / 0,Female,41:08,False,5ycyhter2dq6ajxk,OC,Ocean Child,04:05 ,151,20:18
+#,24,621,40:58,M20 - 29,38,TORONTO,137 / 0,Male,44:11,False,5fbtwh2dffuzy739,FT,Filip Tomic,04:05 ,152,20:51
+#,23,652,40:58,M20 - 29,39,TORONTO,138 / 0,Male,43:59,False,k27xazgbqfbgfbzq,YZ,Yunji Zhao,04:05 ,153,20:43
+#,23,369,41:02,M20 - 29,40,WHITBY,139 / 0,Male,44:07,False,uvrdqz56v3zq7pj4,NC,Nicholas Chung,04:06 ,154,20:31
+#,31,19,41:03,M30 - 39,62,TORONTO,140 / 0,Male,41:13,False,39zfgnxzv6b5vmqj,CB,Chris Bajrak,04:06 ,155,20:06
+#,42,619,41:04,M40 - 49,24,TORONTO,141 / 0,Male,44:06,False,yjpf4y6vtazekabe,RT,Razvan Tolbaru,04:06 ,156,20:12
+#,26,320,41:04,M20 - 29,41,TORONTO,142 / 0,Male,44:12,False,5mbvg6zgatxfx24b,AB,Andrea Battista,04:06 ,157,20:45
+#,42,272,41:07,M40 - 49,25,TORONTO,143 / 0,Male,41:27,False,w2w3c4kgdxummhxd,HX,Heng Xu,04:06 ,158,20:26
+#,27,346,41:08,M20 - 29,42,TORONTO,144 / 0,Male,44:09,False,qfwavpagt4n92zv2,BC,Brian Canham,04:06 ,159,20:43
+#,27,367,41:10,M20 - 29,43,TORONTO,145 / 0,Male,41:23,False,kc75ut3d99jrrfh3,DC,Dakota Christensen,04:06 ,160,19:58
+#,26,608,41:14,M20 - 29,44,MARKHAM,146 / 0,Male,44:15,False,hkmustqzhhm69rjp,JS,Justin Su,04:07 ,161,20:15
+#,43,61,41:15,M40 - 49,26,PICKERING,147 / 0,Male,41:36,False,zyauk7ma2w6p3jgq,DD,Donald Dean,04:07 ,162,19:45
+#,46,213,41:15,M40 - 49,27,TORONTO,148 / 0,Male,41:28,False,bgqvf2vjfdktwc5f,OS,Otello Santini,04:07 ,163,20:15
+#,29,184,41:15,M20 - 29,45,TORONTO,149 / 0,Male,41:26,False,m9s75b2t675zxftk,JP,Jay Park,04:07 ,164,21:00
+#,27,52,41:16,M20 - 29,46,ST. JOHNS,150 / 0,Male,41:26,False,jhwqtajnpgt9e37j,MC,Michael Connors,04:07 ,165,20:15
+#,51,2522,41:18,M50 - 59,3,TORONTO,151 / 0,Male,41:41,True,r4jamyj6v775mrrw,BK,Ben Kaplan,04:07 ,166,20:32
+#,34,368,41:19,M30 - 39,63,MARKHAM,152 / 0,Male,44:35,False,dbwcjafr7cwke72x,LC,Lawrence Chu,04:07 ,167,20:51
+#,38,174,41:20,M30 - 39,64,TORONTO,153 / 0,Male,41:38,False,jx6unhmw4aqx6jcp,CN,Cody Nesbitt,04:07 ,168,20:32
+#,36,17,41:20,M30 - 39,65,TORONTO,154 / 0,Male,41:26,False,rh3jeaqf5eatsjrm,CA,Christopher Arnts,04:07 ,169,20:26
+#,40,5002,41:21,,,,16 / 0,Female,41:22,True,t44adadyjdzs25nd,KL,Kathleen Lawrence,04:08 ,170,20:20
+#,30,578,41:22,M30 - 39,66,TORONTO,155 / 0,Male,44:38,False,txh7yfjhemazanbc,MR,Matthew Roach,04:08 ,171,20:25
+#,44,553,41:24,F40 - 49,1,NORTH YORK,17 / 0,Female,45:04,True,tv42jxba2nw7qtny,LO,Lara Oulahen,04:08 ,172,20:56
+#,34,909,41:24,M30 - 39,67,TORONTO,156 / 0,Male,41:39,False,5nswz9q5carq4xx7,BM,Burke McKenzie,04:08 ,173,20:21
+#,25,137,41:26,M20 - 29,47,TORONTO,157 / 0,Male,41:40,False,vufpduvgqvqbtspa,EL,Edward Lim,04:08 ,174,20:20
+#,43,22,41:29,M40 - 49,28,TORONTO,158 / 0,Male,41:38,False,ms2hh4gy4yw76kkw,AB,Andrew Becker,04:08 ,175,20:18
+#,25,304,41:34,M20 - 29,48,TORONTO,159 / 0,Male,44:56,False,gsxdarne9kbygtr4,PA,PJ Aguinaldo,04:09 ,176,20:57
+#,41,468,41:34,M40 - 49,29,TORONTO,160 / 0,Male,44:46,False,qrzvvngbv3q4wvqx,LK,Liam Kirwan,04:09 ,177,20:25
+#,33,576,41:37,M30 - 39,68,TORONTO,161 / 0,Male,45:04,False,s4v9yrqnpuxwh57j,RR,Ryan Richard,04:09 ,178,21:22
+#,42,1360,41:39,M40 - 49,30,TORONTO,162 / 0,Male,41:51,False,m4994ckkvfdmbq3c,DS,Darrick Sham,04:09 ,179,20:40
+#,38,845,41:39,M30 - 39,69,TORONTO,163 / 0,Male,47:40,False,ttd33nyvgusuhwwb,DH,David Changdae Hyun,04:09 ,180,20:54
+#,25,2554,41:40,F20 - 29,6,TRT,18 / 0,Female,44:40,False,ucbevdmf3sckkx9u,EX,Euphelia Xiang,04:09 ,181,20:58
+#,24,492,41:41,F20 - 29,7,TORONTO,19 / 0,Female,45:10,False,hew62fq6cjsam2t6,EL,Ella Lever,04:10 ,182,20:49
+#,62,104,41:43,M60 - 69,1,TORONTO,164 / 0,Male,41:56,True,5fh9qzwfc9pzpn5k,FJ,Fernando Jara,04:10 ,183,20:30
+#,21,92,41:43,M20 - 29,49,TORONTO,165 / 0,Male,41:59,False,tamzrhmy55xwxtpt,SH,Sama He,04:10 ,184,20:37
+#,27,648,41:44,M20 - 29,50,MARKHAM,166 / 0,Male,44:50,False,xj4bp32mm5k72hx2,TY,Taylor Yap Young,04:10 ,185,20:39
+#,30,73,41:45,M30 - 39,70,TORONTO,167 / 0,Male,44:56,False,33zpj9jpp9363nuq,CF,Carter Fang,04:10 ,186,20:33
+#,29,2511,41:46,M20 - 29,51,TORONTO,168 / 0,Male,42:02,False,cwcvptzmtknnd7wj,MD,Miles Denton,04:10 ,187,20:40
+#,38,847,41:48,M30 - 39,71,TORONTO,169 / 0,Male,41:54,False,5prtwarhqukkeg9b,GJ,Greg Johnston,04:10 ,188,20:27
+#,47,517,41:49,M40 - 49,31,TORONTO,170 / 0,Male,44:51,False,mdyn6rk9dvj6dfu6,MM,Mark McVicar,04:10 ,189,20:54
+#,34,226,41:51,M30 - 39,72,TORONTO,171 / 0,Male,42:13,False,4uwjxxtwxagmheek,MS,Mishaal Sinha,04:11 ,190,20:54
+#,37,315,41:52,F30 - 39,5,LONDON,20 / 0,Female,44:53,False,qpv9qk4udq93ubhs,RA,Ruth Ashton,04:11 ,191,20:57
+#,34,344,41:53,M30 - 39,73,BOWMANVILLE,172 / 0,Male,45:19,False,v2xrg5rmk52jceab,TC,Terry Calves,04:11 ,192,20:44
+#,27,181,41:56,F20 - 29,8,WHITCHURCH-STOUFFVILLE,21 / 0,Female,44:57,False,r3b3aq2vbadtvf7s,KO,Kaitlyn Ohrtman,04:11 ,193,20:57
+#,23,147,41:57,M20 - 29,52,WHITBY,173 / 0,Male,45:10,False,dk4ykn2tugdtknjt,JM,Jake Manafo,04:11 ,194,21:26
+#,24,160,41:59,M20 - 29,53,TORONTO,174 / 0,Male,48:39,False,5qaxracs6vg3p2ch,JM,Jose Mendez,04:11 ,195,21:05
+#,17,386,42:01,M1 - 19,6,UXBRIDGE,175 / 0,Male,45:11,False,zbj35nymzrau4wqc,BC,Brandon Czmorek,04:12 ,196,21:24
+#,29,406,42:01,F20 - 29,9,TORONTO,22 / 0,Female,42:14,False,cb9ahusuytpaz6qd,JE,Jill Eisenhauer,04:12 ,197,21:08
+#,41,625,42:01,M40 - 49,32,TORONTO,176 / 0,Male,45:26,False,xm3cp9f47s65vnyh,BT,Bryan Tyler,04:12 ,198,21:09
+#,27,507,42:03,F20 - 29,10,TORONTO,23 / 0,Female,45:14,False,c3qdhu75k52a9jvg,AM,Alexandra Martin,04:12 ,199,21:00
+#,32,217,42:05,M30 - 39,74,TORONTO,177 / 0,Male,42:19,False,dhx4sv9pk5y74ux3,MS,Mark Shapland,04:12 ,200,20:17
+#,25,101,42:07,F20 - 29,11,TORONTO,24 / 0,Female,42:20,False,he3xpkdvxqebncz4,JJ,Jilly Jacques,04:12 ,201,20:51
+#,43,345,42:07,M40 - 49,33,TORONTO,178 / 0,Male,45:17,False,5czgnt5rweaqyqfx,CC,Colin Campbell,04:12 ,202,21:25
+#,15,134,42:08,M1 - 19,7,TORONTO,179 / 0,Male,42:19,False,9t3tyn3avgh76n9n,DL,Dylan Levy,04:12 ,203,20:39
+#,54,382,42:09,M50 - 59,4,TORONTO,180 / 0,Male,45:15,False,3sgcx2ctcxeyggxq,GC,Gary Cross,04:12 ,204,21:17
+#,47,69,42:11,M40 - 49,34,TORONTO,181 / 0,Male,42:33,False,bt3ezv2hgjbxdqmn,BE,Benjamin Errett,04:13 ,205,20:53
+#,35,145,42:11,M30 - 39,75,TORONTO,182 / 0,Male,54:45,False,gvukqwmv5s3ghmum,RM,Ross Macsporran,04:13 ,206,21:08
+#,30,265,42:11,M30 - 39,76,OAKVILLE,183 / 0,Male,42:23,False,ypx95tbbvhyr3p6u,ZW,Zach Williams,04:13 ,207,20:08
+#,29,261,42:16,F20 - 29,12,TORONTO,25 / 0,Female,42:26,False,2xkmq9ksxk4bhvdg,SW,Sadie-Rae Werner,04:13 ,208,20:33
+#,29,2232,42:16,M20 - 29,54,MISSISSAUGA,184 / 0,Male,45:39,False,2bt2z243x73dd5jv,AG,Adrian Gallo,04:13 ,209,21:34
+#,51,589,42:18,M50 - 59,5,MILTON,185 / 0,Male,45:53,False,hpmnrryr7mb6a7fg,MS,Markus Schatzmann,04:13 ,210,21:11
+#,45,256,42:19,,,PETERBOROUGH,26 / 0,Female,42:40,True,kzknupa93chgyka2,KW,Kasey Walsh,04:13 ,211,20:48
+#,49,138,42:19,M40 - 49,35,TORONTO,186 / 0,Male,42:27,False,t23acpx73hsmewyd,DL,Daniel Ling,04:13 ,212,20:35
+#,35,71,42:22,M30 - 39,77,TORONTO,187 / 0,Male,42:33,False,xwgxsyrn3h4gjv2n,CF,Cesar Fa,04:14 ,213,20:46
+#,27,351,42:24,M20 - 29,55,WHITBY,188 / 0,Male,45:32,False,9s3pvxwcn2uzjheb,IC,Isaac Casey,04:14 ,214,21:10
+#,35,439,42:24,M30 - 39,78,TORONTO,189 / 0,Male,42:39,False,gspcqzxttbmjgyd2,SH,Simon Harvey,04:14 ,215,20:42
+#,44,233,42:25,M40 - 49,36,TORONTO,190 / 0,Male,42:38,False,dvabjxmqjhqxf9b3,RS,Ron Spreeuwenberg,04:14 ,216,20:38
+#,30,400,42:27,M30 - 39,79,LONDON,191 / 0,Male,45:35,False,65kmm5amy2p73ez3,CD,Chris Drummond,04:14 ,217,21:31
+#,52,436,42:27,M50 - 59,6,WATERLOO,192 / 0,Male,45:44,False,kuze3w6vfa4v9ud4,DH,Dave Harmsworth,04:14 ,218,21:32
+#,45,629,42:27,M40 - 49,37,TORONTO,193 / 0,Male,55:02,False,tmrppsvs36pfyrbw,NV,Nate Vangeest,04:14 ,219,21:21
+#,55,111,42:27,M50 - 59,7,TORONTO,194 / 0,Male,45:30,False,huud77djb2e3betu,DK,Doug Kells,04:14 ,220,21:24
+#,24,448,42:33,M20 - 29,56,TORONTO,195 / 0,Male,45:44,False,gxxgetujgcekzbk5,JH,Joseph Hunter,04:15 ,221,22:00
+#,25,423,42:33,F20 - 29,13,TORONTO,27 / 0,Female,45:55,False,3k6chjtssazu2cnm,TG,Theresa Genua,04:15 ,222,21:05
+#,40,348,42:34,M40 - 49,38,PICKERING,196 / 0,Male,45:47,False,j5qcmg2524g655hf,MC,Michael Carr,04:15 ,223,21:18
+#,32,83,42:34,M30 - 39,80,TORONTO,197 / 0,Male,42:46,False,sanm29wjhm33wnkq,BG,Brendan Gleason,04:15 ,224,20:34
+#,26,618,42:34,M20 - 29,57,TORONTO,198 / 0,Male,45:41,False,ujyxeqd3nzmj2ae5,WT,Wesley Toh,04:15 ,225,21:10
+#,53,308,42:34,M50 - 59,8,TORONTO,199 / 0,Male,45:39,False,bzre52yxkwac6y56,DA,Daniel Ambrosini,04:15 ,226,21:17
+#,30,340,42:36,F30 - 39,6,CAMBRIDGE,28 / 0,Female,45:47,False,gk9m5kt62ek9unwz,EB,Emily Brohman,04:15 ,227,21:10
+#,37,431,42:39,M30 - 39,81,TORONTO,200 / 0,Male,45:45,False,h4ukvzc7mhjnvpe4,DG,Daniel Goodwin,04:15 ,228,21:18
+#,32,379,42:39,M30 - 39,82,TORONTO,201 / 0,Male,45:50,False,qheb9jf67bxzfq6g,JC,Joshua Conde Ng,04:15 ,229,21:40
+#,29,136,42:40,M20 - 29,58,TORONTO,202 / 0,Male,45:48,False,pd4fmx76bkqzut2r,RL,Ryan Lichtblau,04:15 ,230,20:45
+#,35,132,42:43,F30 - 39,7,GWUANGJU-SI,29 / 0,Female,43:03,False,2ncxvdhgx7db9jh3,SL,Sena Lee,04:16 ,231,21:27
+#,54,144,42:43,M50 - 59,9,TORONTO,203 / 0,Male,42:56,False,mzwwpbeunsukbas5,JM,Jason Macfarlane,04:16 ,232,21:16
+#,41,40,42:46,M40 - 49,39,MISSISSAUGA,204 / 0,Male,42:54,False,fjz6sd9c3vvumatg,DC,Drew Campbell,04:16 ,233,21:33
+#,49,929,42:46,M40 - 49,40,TORONTO,205 / 0,Male,46:10,False,35vsdzkguvtpddz9,AM,Antti Muhonen,04:16 ,234,21:51
+#,13,2517,42:48,M1 - 19,8,TORONTO,206 / 0,Male,42:52,False,m5f2jufk6nghretk,EH,Esko Hirani,04:16 ,235,20:29
+#,30,1053,42:48,M30 - 39,83,PORT PERRY,207 / 0,Male,46:01,False,heutgtcsbzzs2xfm,NW,Nickolaj Wood,04:16 ,236,21:29
+#,34,636,42:49,M30 - 39,84,TORONTO,208 / 0,Male,43:08,False,47jq5tab6sxc2ydw,JW,Jacob Wegner,04:16 ,237,21:00
+#,29,110,42:50,M20 - 29,59,TORONTO,209 / 0,Male,43:04,False,3e27jnwn269f2a9k,LK,Liam Keller,04:16 ,238,20:56
+#,37,489,42:55,M30 - 39,85,TORONTO,210 / 0,Male,46:19,False,hhszyenrsnrqfzhg,ML,Michael Lee,04:17 ,239,21:20
+#,35,506,42:56,F30 - 39,8,PETERBOROUGH,30 / 0,Female,46:09,False,2na4urk6hqzc3kb9,EM,Erin Makins,04:17 ,240,21:19
+#,26,443,42:56,M20 - 29,60,TORONTO,211 / 0,Male,46:06,False,utaf5g2x79bexdf7,PH,Patrick Hinton,04:17 ,241,21:45
+#,36,260,42:56,M30 - 39,86,TORONTO,212 / 0,Male,43:03,False,ukjqtyzryttjem9e,BW,Ben Wedge,04:17 ,242,20:54
+#,52,480,42:57,M50 - 59,10,TORONTO,213 / 0,Male,46:10,False,nxabph2anq6yzczq,DL,David Larock,04:17 ,243,21:35
+#,34,331,42:58,M30 - 39,87,TORONTO,214 / 0,Male,46:24,False,rmxurhstjzk56tbn,MB,Matt Bolivar,04:17 ,244,21:58
+#,51,544,43:03,F50 - 59,1,TORONTO,31 / 0,Female,46:10,True,d2zgfngj34pt7e3e,JN,Jennifer Nicol,04:18 ,245,21:26
+#,27,259,43:04,M20 - 29,61,WINNIPEG,215 / 0,Male,43:22,False,69nks4krssm47chn,TW,Terry Wang,04:18 ,246,21:12
+#,34,605,43:06,M30 - 39,88,TORONTO,216 / 0,Male,46:13,False,bpbyj5kjv676egb4,ES,Emanuel Spektor,04:18 ,247,21:26
+#,43,547,43:06,M40 - 49,41,TORONTO,217 / 0,Male,46:27,False,wmewht9mzsre4jsh,SO,Sean Omolloy,04:18 ,248,21:43
+#,39,628,43:09,M30 - 39,89,BRAMPTON,218 / 0,Male,46:14,False,sfwjp5yf6x4j5g69,BV,Brian Van Stokkum,04:18 ,249,21:47
+#,41,80,43:10,F40 - 49,2,TORONTO,32 / 0,Female,49:37,True,abzea5pfdxbrmpeg,KG,Kara Gaston,04:18 ,250,22:05
+#,37,1308,43:10,F30 - 39,9,TORONTO,33 / 0,Female,49:10,False,4pbebsthdh7zvzdz,HM,Hollie Monk,04:18 ,251,21:44
+#,42,444,43:14,F40 - 49,3,TORONTO,34 / 0,Female,46:26,True,ndaqs2znxzw2ddv5,FH,Fiona Hobler,04:19 ,252,21:35
+#,24,212,43:14,M20 - 29,62,MARKHAM,219 / 0,Male,43:31,False,n7y4cqeqbfabm2qm,NS,Nick Sandu,04:19 ,253,21:27
+#,37,341,43:16,M30 - 39,90,TO,220 / 0,Male,46:17,False,9nan3e3ghh4qdpdr,BB,Bryan Buckley,04:19 ,254,21:12
+#,37,335,43:16,M30 - 39,91,TORONTO,221 / 0,Male,47:00,False,euvvv4bka25vq9jg,FB,Femi Braimakh,04:19 ,255,21:52
+#,45,418,43:17,M40 - 49,42,TORONTO,222 / 0,Male,46:21,False,yv9tt3abezn52dys,MG,Matthew Galeazza,04:19 ,256,21:58
+#,31,387,43:20,M30 - 39,92,MISSISSAUGA,223 / 0,Male,46:46,False,r733dn4w42deu34c,MC,Mitchell Czornodolskyj,04:19 ,257,21:53
+#,45,43,43:21,F40 - 49,4,PETERBOROUGH,35 / 0,Female,43:42,False,zqtruhymfwbbnufx,AC,Anne Cavanagh,04:20 ,258,21:22
+#,28,210,43:22,M20 - 29,63,TORONTO,224 / 0,Male,46:43,False,dmmerykuch3gppba,AS,Ali Saleh,04:20 ,259,21:56
+#,26,339,43:22,M20 - 29,64,TORONTO,225 / 0,Male,46:58,False,thj6kbpsmdta7pqz,CB,Cole Brodkin,04:20 ,260,21:32
+#,42,336,43:22,M40 - 49,43,TORONTO,226 / 0,Male,46:30,False,t7ka5hrqae2qgbe3,AB,Andrew Bramm,04:20 ,261,21:30
+#,31,483,43:23,M30 - 39,93,TORONTO,227 / 0,Male,46:25,False,kahhy4h4ezf6nnve,TL,Thomas Le Coupanec,04:20 ,262,21:33
+#,46,550,43:23,F40 - 49,5,TORONTO,36 / 0,Female,46:26,False,545444zvus4zec24,RO,Rosanna Olsen,04:20 ,263,21:40
+#,41,375,43:23,F40 - 49,6,MISSISSAUGA,37 / 0,Female,43:41,False,jbfrexqxpu5fjmm9,JC,Jodi Clatworthy,04:20 ,264,21:20
+#,36,533,43:25,M30 - 39,94,TORONTO,228 / 0,Male,46:38,False,3vhs7uz9axd5y3pn,UN,Umair Nasir,04:20 ,265,21:45
+#,24,733,43:25,M20 - 29,65,TORONTO,229 / 0,Male,49:29,False,9vj2r2ydumhrxnw6,JB,Jacob Bresolin,04:20 ,266,21:47
+#,30,503,43:26,F30 - 39,10,TORONTO,38 / 0,Female,46:48,False,s2t32huvvc3g22qf,CM,Cristina Macedo,04:20 ,267,21:44
+#,26,498,43:29,M20 - 29,66,TORONTO,230 / 0,Male,46:30,False,5nyvragekadn6t6a,AL,Aidan Lirette,04:20 ,268,21:31
+#,32,462,43:31,F30 - 39,11,TORONTO,39 / 0,Female,46:34,False,huw2s5e2ys2zcq9u,CK,Caitlin Kennific-Stephens,04:21 ,269,21:57
+#,40,397,43:31,M40 - 49,44,TORONTO,231 / 0,Male,46:40,False,gaa5eykx7jf2es9p,MD,Michael Dooley,04:21 ,270,21:41
+#,26,374,43:33,F20 - 29,14,TORONTO,40 / 0,Female,47:00,False,7ebu2kdyuwqctcsk,AC,Ava Clarke,04:21 ,271,21:43
+#,62,393,43:33,M60 - 69,2,TORONTO,232 / 0,Male,46:44,True,zuypbecdae4k7jcm,ND,Nigel Didcock,04:21 ,272,21:36
+#,29,528,43:34,M20 - 29,67,TORONTO,233 / 0,Male,46:42,False,bwxnyp6gcq5tjspv,KM,Kevin Murphy,04:21 ,273,20:58
+#,30,854,43:34,M30 - 39,95,TORONTO,234 / 0,Male,46:46,False,shp2npm9k9xgq4jn,MK,Minsang Kim,04:21 ,274,22:00
+#,54,479,43:35,M50 - 59,11,TORONTO,235 / 0,Male,46:38,False,a6wjfzeruyk9p3an,ML,Malcolm Lang,04:21 ,275,21:36
+#,43,563,43:36,M40 - 49,45,TORONTO,236 / 0,Male,46:51,False,pkkk6b4d2k5fqbth,WP,Ward Pitfield,04:21 ,276,21:59
+#,35,441,43:37,F30 - 39,12,WATERLOO,41 / 0,Female,46:48,False,57qs9kvjxxd53tv3,SH,Sarah Heesaker,04:21 ,277,22:17
+#,44,532,43:38,M40 - 49,46,OSHAWA,237 / 0,Male,46:48,False,rkv9m5p9uy36jwxw,MN,Mike Narducci,04:21 ,278,21:37
+#,30,573,43:40,M30 - 39,96,TORONTO,238 / 0,Male,55:54,False,42gcfnramj3kjvpy,RR,Richard Ren,04:21 ,279,22:18
+#,32,2498,43:43,M30 - 39,97,TORONTO,239 / 0,Male,46:56,False,vffw6mydypah64qn,CB,Chris Blanco,04:22 ,280,22:02
+#,30,446,43:44,F30 - 39,13,TORONTO,42 / 0,Female,47:07,False,ubv5v3xtpg4wd6zq,BH,Becca Hood,04:22 ,281,22:15
+#,44,607,43:45,F40 - 49,7,TORONTO,43 / 0,Female,46:48,False,t22f39fgx9bdywcm,LS,Lee-Anne Stayner,04:22 ,282,22:09
+#,36,485,43:48,M30 - 39,98,TORONTO,240 / 0,Male,47:30,False,y2xyv3mqkv25xgtn,EL,Edward Lee,04:22 ,283,22:15
+#,27,187,43:49,M20 - 29,68,TORONTO,241 / 0,Male,44:11,False,cmdzfpyd423cvzu9,GP,Gavin Pedder,04:22 ,284,21:50
+#,43,790,43:49,M40 - 49,47,TORONTO,242 / 0,Male,47:08,False,vx6aw7dhcr369htp,HE,Hooman Ebrahimi,04:22 ,285,22:32
+#,40,427,43:50,M40 - 49,48,TORONTO,243 / 0,Male,49:59,False,b6b9t4fuk7dakc9h,MG,Matthew Gillespie,04:22 ,286,22:11
+#,40,447,43:50,M40 - 49,49,TORONTO,244 / 0,Male,47:03,False,scuftgkzbkgxbytp,AH,Adam Howard,04:22 ,287,21:46
+#,26,337,43:51,M20 - 29,69,TORONTO,245 / 0,Male,50:00,False,64gmvtmepsbztg4a,JB,Jamie Brennan,04:23 ,288,21:57
+#,31,540,43:53,M30 - 39,99,TORONTO,246 / 0,Male,47:35,False,tcmra3yvhrwrygw6,DN,Dima Nguyen,04:23 ,289,22:03
+#,27,14,43:55,M20 - 29,70,VAUGHAN,247 / 0,Male,47:09,False,nszm5cz5j4uxrgmb,SA,Sulmaan Ali,04:23 ,290,22:14
+#,31,13,43:56,M30 - 39,100,TORONTO,248 / 0,Male,44:12,False,mqa4wp2c46r4wfy6,AA,Ar-Jay Agmata,04:23 ,291,21:41
+#,34,410,43:57,M30 - 39,101,TORONTO,249 / 0,Male,47:26,False,depc2vne2z7vpzhw,GF,Gabor Farkas,04:23 ,292,22:35
+#,32,434,43:59,M30 - 39,102,ETOBICOKE,250 / 0,Male,47:08,False,929wvebwup9ff5aq,AG,Andrew Gryb,04:23 ,293,21:40
+#,39,347,44:00,M30 - 39,103,TORONTO,251 / 0,Male,47:06,False,vc4a45f974g9953q,BC,Bruno Carbonari,04:23 ,294,21:37
+#,49,1127,44:01,M40 - 49,50,TORONTO,252 / 0,Male,47:09,False,33pb9hgjggvwcnzn,DB,David Brook,04:24 ,295,22:08
+#,36,50,44:02,M30 - 39,104,TORONTO,253 / 0,Male,47:07,False,nqkbmgb9qey53jxu,SC,Stewart Chisholm,04:24 ,296,21:46
+#,34,549,44:03,F30 - 39,14,TORONTO,44 / 0,Female,47:21,False,t2hxukkzrujsbfvs,RO,Rachel Oliveros,04:24 ,297,22:07
+#,45,20,44:03,F40 - 49,8,NEWMARKET,45 / 0,Female,47:10,False,ptpjj6d422pqqm4m,EB,Erin Bates,04:24 ,298,22:21
+#,32,585,44:03,M30 - 39,105,TORONTO,254 / 0,Male,47:25,False,zqe5re3ggdg6zjy3,MR,Matthew Russell,04:24 ,299,22:39
+#,34,488,44:03,M30 - 39,106,MARKHAM,255 / 0,Male,47:20,False,gwempbcdu5sp4xxy,ML,Michael Lee,04:24 ,300,22:13
+#,33,118,44:03,M30 - 39,107,MISSISSAUGA,256 / 0,Male,44:20,False,qy394rg2ybsegsb3,DK,Dhandapani Kumar,04:24 ,301,21:56
+#,31,175,44:04,M30 - 39,108,TORONTO,257 / 0,Male,44:21,False,3kzh2guc2qzj624t,MN,Manh Huy Nguyen,04:24 ,302,21:11
+#,34,414,44:06,M30 - 39,109,BURLINGTON,258 / 0,Male,47:17,False,sv9pxc64ppehdnmm,BC,Brian Curran,04:24 ,303,21:53
+#,48,634,44:06,M40 - 49,51,TORONTO,259 / 0,Male,47:14,False,hurustzx3jbcbvzm,CW,Craig Walsh,04:24 ,304,21:53
+#,30,714,44:07,M30 - 39,110,TORONTO,260 / 0,Male,47:29,False,gmuyj2qpjd9akvp3,MA,Miguel Arias,04:24 ,305,22:20
+#,32,2432,44:10,M30 - 39,111,TORONTO,261 / 0,Male,1:00:13,False,fecq4ttvssv3z43h,CM,Craig Madho,04:24 ,306,15:35
+#,27,36,44:13,M20 - 29,71,TORONTO,262 / 0,Male,44:25,False,p6b2rtkbjqttsp3j,AB,Andrei Bursugiu,04:25 ,307,21:42
+#,28,496,44:14,M20 - 29,72,RICHMOND HILL,263 / 0,Male,50:43,False,2rvuhh9xppz3kt5z,ML,Matt Lim,04:25 ,308,22:21
+#,41,464,44:17,M40 - 49,52,TORONTO,264 / 0,Male,50:31,False,d6auexa3jccvtybs,NK,Naimul Khan,04:25 ,309,22:05
+#,34,626,44:17,M30 - 39,112,TORONTO,265 / 0,Male,50:25,False,nn9qs7gbapm3hpxn,PV,Pablo Vallejo,04:25 ,310,22:46
+#,30,895,44:17,F30 - 39,15,TORONTO,46 / 0,Female,50:42,False,mtzuwz3bfr7c2m49,KM,Kate Macfarlane,04:25 ,311,22:31
+#,51,130,44:18,F50 - 59,2,ETOBICOKE,47 / 0,Female,47:36,True,nr6nnda2yxrwqrwp,ML,Monica Lee,04:25 ,312,22:33
+#,57,81,44:18,M50 - 59,12,TORONTO,266 / 0,Male,44:42,False,9dm3z9bp9gu9wga4,RG,Robert Gazzale,04:25 ,313,22:21
+#,31,535,44:19,F30 - 39,16,TORONTO,48 / 0,Female,48:06,False,sp96hhgzryrqypd4,EN,Emily Nespolo,04:25 ,314,21:56
+#,33,248,44:20,M30 - 39,113,TORONTO,267 / 0,Male,44:37,False,djx35cu7bmt43699,LT,Luke Tincknell,04:25 ,315,22:02
+#,24,354,44:22,F20 - 29,15,LONDON,49 / 0,Female,47:51,False,6m3vktz23vf5ys4n,EC,Emma Cervinka,04:26 ,316,22:33
+#,38,620,44:22,F30 - 39,17,TORONTO,50 / 0,Female,47:39,False,ve5xg344v44xfkuc,ST,Sara Tomenson,04:26 ,317,22:02
+#,31,1046,44:23,F30 - 39,18,TORONTO,51 / 0,Female,50:27,False,z3drkvrrx2gn6wuc,HW,Hannah Waters,04:26 ,318,22:17
+#,22,850,44:23,M20 - 29,73,TORONTO,268 / 0,Male,50:49,False,mkytmng69mmmn3ch,PK,Paya Kashi,04:26 ,319,22:49
+#,36,225,44:24,M30 - 39,114,MISSISSAUGA,269 / 0,Male,44:34,False,rz9hxcvz4gpffqyf,AS,Abhishek Singh,04:26 ,320,21:37
+#,31,817,44:24,M30 - 39,115,TORONTO,270 / 0,Male,50:25,False,uwnvht4ktbc7wjqh,DG,Daryl Gonsalves,04:26 ,321,21:53
+#,25,396,44:24,M20 - 29,74,TORONTO,271 / 0,Male,47:35,False,sj6jw5h45z922cz2,FD,Federico Dolan,04:26 ,322,21:59
+#,23,413,44:24,F20 - 29,16,TORONTO,52 / 0,Female,47:48,False,fjd46mwmfwg6xmry,LF,Luana Figueiredo,04:26 ,323,22:04
+#,99,2105,44:25,X1 - 99,1,,1,Unknown,47:37,True,hnwpt4yf62q3mgst,UN,Unknown Name,04:26 ,324,22:06
+#,45,537,44:25,M40 - 49,53,WHITCHURCH-STOUFFVILLE,272 / 0,Male,47:37,False,rrszmq7ynhxhxkrg,JN,Jim NG Cheong Tin,04:26 ,325,21:58
+#,60,1052,44:25,M60 - 69,3,WATERLOO,273 / 0,Male,47:49,True,n5nnau7tm6cy3qfz,MW,Mitch Wilson,04:26 ,326,22:27
+#,33,871,44:25,M30 - 39,116,TORONTO,274 / 0,Male,47:36,False,k7t56fbbx4crd7qx,TL,Tianning Lao,04:26 ,327,21:49
+#,42,746,44:26,M40 - 49,54,TORONTO,275 / 0,Male,50:40,False,4bm5wy7whueaz3k6,RC,Robert Cardie,04:26 ,328,22:55
+#,35,461,44:27,M30 - 39,117,ELORA,276 / 0,Male,50:43,False,vdwr4werua4hdwcr,NK,Nate Kennedy,04:26 ,329,22:28
+#,36,986,44:28,M30 - 39,118,HALTON HILLS,277 / 0,Male,50:47,False,znetdykkb6kp7346,LR,Lukasz Rybczynski,04:26 ,330,22:30
+#,56,1010,44:29,M50 - 59,13,TORONTO,278 / 0,Male,50:41,False,np533uveukexejrm,AS,Andrew Steer,04:26 ,331,22:12
+#,41,567,44:29,M40 - 49,55,WOODBRIDGE,279 / 0,Male,47:41,False,je24unmd4ggdhfff,OP,Orestes Puente,04:26 ,332,22:02
+#,35,359,44:31,M30 - 39,119,NORTH YORK,280 / 0,Male,56:33,False,p5ygyasrswhhr243,DC,Desmond Chau,04:27 ,333,22:19
+#,38,653,44:32,M30 - 39,120,NORTH YORK,281 / 0,Male,47:36,False,b4ucds4eh6xysdvc,YZ,Yi Zheng,04:27 ,334,22:07
+#,33,1330,44:33,M30 - 39,121,TORONTO,282 / 0,Male,50:34,False,ymxexcrmc3eawxh7,KP,Kenrick Phillip,04:27 ,335,21:56
+#,17,2166,44:33,M1 - 19,9,TORONTO,283 / 0,Male,47:56,False,5j6wecsrkf7g3pvu,JD,James Dorey,04:27 ,336,21:35
+#,42,495,44:34,F40 - 49,9,TORONTO,53 / 0,Female,47:35,False,cuguaqdp6zagdrp4,AL,Andrea Lilley,04:27 ,337,21:53
+#,52,227,44:35,M50 - 59,14,TORONTO,284 / 0,Male,47:36,False,skgfm2bsc7mgzve5,JS,Jason Skillicorn,04:27 ,338,22:52
+#,27,609,44:35,M20 - 29,75,VAUGHAN,285 / 0,Male,50:58,False,5g47nxmcm4hcf6tx,AS,Aaron Subel,04:27 ,339,22:28
+#,41,649,44:35,F40 - 49,10,TORONTO,54 / 0,Female,47:41,False,wj3yy5fet5z5zggf,KY,Kimberly Yeung,04:27 ,340,22:18
+#,49,523,44:36,M40 - 49,56,TORONTO,286 / 0,Male,47:41,False,exjzm5nwpgepzxtf,AM,Andrew Moffat,04:27 ,341,22:20
+#,19,1193,44:36,M1 - 19,10,TORONTO,287 / 0,Male,54:08,False,q4a4ra2c34qcn4h9,MG,Maxime Girardin,04:27 ,342,22:59
+#,30,1027,44:39,F30 - 39,19,TORONTO,55 / 0,Female,47:51,False,vbkpjq7t3qqkb7zq,MT,Marina Timmins,04:27 ,343,22:21
+#,31,522,44:41,F30 - 39,20,TORONTO,56 / 0,Female,47:46,False,gwhrfczsbz4aaw55,LM,Leigh Merotto,04:28 ,344,22:35
+#,12,751,44:41,M1 - 19,11,TORONTO,288 / 0,Male,48:02,False,mwbvjq3b9ejy2s5b,CC,Casimir Carr,04:28 ,345,22:34
+#,46,750,44:42,M40 - 49,57,TORONTO,289 / 0,Male,48:03,False,h6mdnnykkfja3ntz,MC,Matt Carr,04:28 ,346,22:38
+#,25,89,44:42,M20 - 29,76,RICHMOND HILL,290 / 0,Male,45:05,False,taz7uehcsxa4dqaf,YH,Yahui Hao,04:28 ,347,20:34
+#,40,409,44:42,M40 - 49,58,TORONTO,291 / 0,Male,48:09,False,zsknb5pyxc9n3bsq,SE,Saul Espinosa,04:28 ,348,22:12
+#,27,864,44:44,F20 - 29,17,TORONTO,57 / 0,Female,50:51,False,uyfwmjend32ckp3a,SK,Sara Krupica,04:28 ,349,23:00
+#,53,543,44:45,M50 - 59,15,TORONTO,292 / 0,Male,47:48,False,wfv3bk6s4cy6pc7a,AN,Adam Nicklin,04:28 ,350,22:08
+#,32,476,44:47,F30 - 39,21,WHITBY,58 / 0,Female,47:53,False,qu9s3hkuc76qrjud,NK,Nora Kosmidis,04:28 ,351,21:43
+#,28,366,44:49,M20 - 29,77,TORONTO,293 / 0,Male,48:16,False,y42ncvdgqj5tnady,KC,Kartik Chopra,04:28 ,352,22:43
+#,45,190,44:50,M40 - 49,59,TORONTO,294 / 0,Male,47:53,False,znx3hpx9ybnuk4wp,AP,Alex Pizale,04:28 ,353,22:31
+#,50,422,44:51,M50 - 59,16,TORONTO,295 / 0,Male,47:59,False,zfezda5npkghgc9t,AG,Arthur Garrido,04:29 ,354,22:41
+#,27,541,44:52,M20 - 29,78,TORONTO,296 / 0,Male,48:01,False,74f7pwacu4d7yunh,TN,Thomas Nguyen,04:29 ,355,22:18
+#,30,568,44:54,M30 - 39,122,TORONTO,297 / 0,Male,48:17,False,pdfyhvz76xj9fbuw,ER,Ernesto Ramos,04:29 ,356,22:36
+#,33,779,44:54,M30 - 39,123,BRAMPTON,298 / 0,Male,51:20,False,53q9bs3gvhs5uze2,PD,Patrick De Herrera,04:29 ,357,22:19
+#,37,577,44:55,M30 - 39,124,BRAMPTON,299 / 0,Male,48:18,False,d2q6e3uryj7fmss2,MR,Mauricio Rios,04:29 ,358,22:31
+#,31,717,44:56,M30 - 39,125,TORONTO,300 / 0,Male,51:25,False,r6wsccqdhfa7v7kf,MB,Michael Baldanza,04:29 ,359,22:31
+#,40,373,44:57,F40 - 49,11,TORONTO,59 / 0,Female,47:59,False,cam7s9ckr4dqmczc,KC,Kendal Clarke,04:29 ,360,22:05
+#,39,917,44:58,M30 - 39,126,TORONTO,301 / 0,Male,51:46,False,4zrqvyszv9ejbvxd,BM,Brad Middleton,04:29 ,361,23:02
+#,26,852,45:00,F20 - 29,18,BELLEVILLE,60 / 0,Female,51:05,False,e6rh5ktu2ys6yyv7,KK,Kaitlin Kawam,04:29 ,362,22:19
+#,35,380,45:00,F30 - 39,22,TORONTO,61 / 0,Female,48:08,False,kx6cjhujk775k9b3,CC,Cintia Costa,04:29 ,363,22:24
+#,65,322,45:01,M60 - 69,4,SCARBOROUGH,302 / 0,Male,48:14,False,4atvggp9vdvht7ce,CB,Colin Beale,04:30 ,364,22:45
+#,41,1522,45:02,F40 - 49,12,SCARBOROUGH,62 / 0,Female,48:08,False,gxcnzapgkunx92zd,JB,Jacqueline Beaudry,04:30 ,365,22:33
+#,31,921,45:04,M30 - 39,127,TORONTO,303 / 0,Male,51:34,False,q5xpweuqhyr7czau,JM,Jonathan Miranda,04:30 ,366,22:45
+#,43,514,45:07,M40 - 49,60,TORONTO,304 / 0,Male,48:12,False,p4ya2amxapr4df9g,MM,Matt McMullen,04:30 ,367,22:12
+#,43,267,45:07,M40 - 49,61,MARKHAM,305 / 0,Male,51:28,False,p677kqzrecu77565,WW,Wai Cheong Wong,04:30 ,368,24:02
+#,52,417,45:10,M50 - 59,17,TORONTO,306 / 0,Male,48:20,False,99vtm37xxjnz7zpr,KF,Kelly France,04:30 ,369,22:43
+#,27,370,45:11,M20 - 29,79,TORONTO,307 / 0,Male,48:30,False,tsqtj3qdxjsfhxgx,SC,Stone Cieslok,04:31 ,370,22:39
+#,55,582,45:12,M50 - 59,18,TORONTO,308 / 0,Male,48:23,False,jpu6t6wj2nzqtprg,DR,Duane Rollins,04:31 ,371,22:04
+#,14,334,45:12,M1 - 19,12,TORONTO,309 / 0,Male,48:22,False,jh22hj5rgpeb9kgk,OB,Oliver Bougie,04:31 ,372,21:50
+#,29,372,45:12,M20 - 29,80,TORONTO,310 / 0,Male,48:27,False,uuwsh2e97zyvupk2,SC,Sean Clapperton,04:31 ,373,21:57
+#,37,164,45:15,M30 - 39,128,TORONTO,311 / 0,Male,48:27,False,qnwkt6v9zgatdabv,GM,German Minich,04:31 ,374,21:58
+#,52,451,45:15,M50 - 59,19,TORONTO,312 / 0,Male,48:33,False,9pepaqyp93zgvtkg,AJ,Alexandre Jalleau,04:31 ,375,22:25
+#,34,793,45:15,M30 - 39,129,TORONTO,313 / 0,Male,51:50,False,svdvbtp7cvptp6kt,JE,Justin Elchakieh,04:31 ,376,22:57
+#,45,574,45:18,M40 - 49,62,TORONTO,314 / 0,Male,48:30,False,gpjtt5wb9ynex2h7,SR,Stefan Renckens,04:31 ,377,23:18
+#,24,300,45:22,M20 - 29,81,RICHMOND HILL,315 / 0,Male,49:08,False,2k3wrgqjtndrz7fc,RA,Radmehr Abdollahi,04:32 ,378,22:51
+#,24,588,45:23,M20 - 29,82,TORONTO,316 / 0,Male,48:40,False,wyeq6drenxurd74p,YS,Youssef Sarofim,04:32 ,379,22:38
+#,29,44,45:24,M20 - 29,83,TORONTO,317 / 0,Male,48:46,False,jrye7qysbq2gja24,JC,Jonathan Cerdan,04:32 ,380,23:00
+#,46,343,45:24,F40 - 49,13,ETOBICOKE,63 / 0,Female,48:51,False,7ze6kch53zuqcjgq,MC,Martina Cahill,04:32 ,381,23:28
+#,53,381,45:25,M50 - 59,20,TORONTO,318 / 0,Male,48:29,False,azmeeukrppxkd773,MC,Michael Cox,04:32 ,382,22:49
+#,58,627,45:26,M50 - 59,21,MISSISSAUGA,319 / 0,Male,48:43,False,z6f9326h7cyjf4gb,SV,Steven Van Alstine,04:32 ,383,22:40
+#,35,211,45:26,M30 - 39,130,OSHAWA,320 / 0,Male,51:48,False,kzb5fxywjtubvwpb,LS,Leonard San Juan,04:32 ,384,23:56
+#,28,1035,45:27,M20 - 29,84,AJAX,321 / 0,Male,52:09,False,qcbgr5c5ber6gvtq,RV,Ryan Valadao,04:32 ,385,22:51
+#,33,723,45:28,M30 - 39,131,TORONTO,322 / 0,Male,51:31,False,qcdstj9rybd7tyem,MB,Mark Baxter,04:32 ,386,22:39
+#,32,425,45:28,M30 - 39,132,TORONTO,323 / 0,Male,51:56,False,gztrpx6tzrxcnfas,MG,Matthew Giambattista,04:32 ,387,22:55
+#,35,739,45:31,M30 - 39,133,TORONTO,324 / 0,Male,51:41,False,6ckqqe5vy4zcss2v,JB,Jordan Bunda,04:33 ,388,23:27
+#,30,707,45:32,M30 - 39,134,TORONTO,325 / 0,Male,51:33,False,mghzj6swgb9dm4s3,CA,Craig Aitchison,04:33 ,389,22:01
+#,30,415,45:34,M30 - 39,135,MISSISSAUGA,326 / 0,Male,49:19,False,cbezgqnjtbmfbuty,EF,Evan Fitzgerald,04:33 ,390,23:09
+#,31,193,45:35,M30 - 39,136,TORONTO,327 / 0,Male,49:09,False,v5h69b4kq3u59m33,AP,Adam Pope,04:33 ,391,23:25
+#,40,538,45:37,M40 - 49,63,TORONTO,328 / 0,Male,49:00,False,c2rd5qkuvm57dn7g,AN,Adam Ngan,04:33 ,392,23:13
+#,35,637,45:38,F30 - 39,23,RICHMOND HILL,64 / 0,Female,49:00,False,m5dq5tfb957dgcjt,XW,Xuelai Wei,04:33 ,393,22:44
+#,63,487,45:40,M60 - 69,5,TORONTO,329 / 0,Male,49:01,False,hqtq69yq47qrap99,SL,Soojin Lee,04:33 ,394,22:46
+#,42,923,45:40,F40 - 49,14,BRADFORD WEST GWILLIMBURY,65 / 0,Female,52:07,False,d6rpzhea4u9gfntd,JM,Julia Morales,04:33 ,395,23:19
+#,22,482,45:40,M20 - 29,85,TORONTO,330 / 0,Male,49:10,False,dyrgwjzyh7kdz3ba,FL,Fernando Lazcano,04:33 ,396,22:41
+#,31,519,45:43,M30 - 39,137,TORONTO,331 / 0,Male,55:03,False,sdempc6s3u6zunsg,EM,Enrique Melo,04:34 ,397,22:34
+#,26,2518,45:43,F20 - 29,19,OAKVILLE,66 / 0,Female,48:57,False,ppgfuymz6z3tmyxy,JJ,Jamie Jang,04:34 ,398,22:37
+#,26,575,45:44,M20 - 29,86,AURORA,332 / 0,Male,48:52,False,frf5qyhuq7hba5x2,IR,Ian Reynolds,04:34 ,399,22:44
+#,24,832,45:44,M20 - 29,87,TORONTO,333 / 0,Male,52:18,False,q5vkvhxyeye3b5np,UH,Usman Hameed Ullah,04:34 ,400,23:09
+#,36,319,45:44,M30 - 39,138,NEWMARKET,334 / 0,Male,51:48,False,yvwh6d5y2bjgk2zn,SB,Scott Bates,04:34 ,401,23:40
+#,33,858,45:46,M30 - 39,139,TORONTO,335 / 0,Male,52:23,False,4qy4td4syfteqw3g,AK,Artem Kobrin,04:34 ,402,22:59
+#,30,394,45:46,M30 - 39,140,WATERLOO,336 / 0,Male,49:02,False,sq9t3uv4uvyetn5b,PD,PJ Diza,04:34 ,403,22:36
+#,33,534,45:47,M30 - 39,141,TORONTO,337 / 0,Male,52:15,False,z272jdjtpb3mkuvv,AN,Adam Nespolo,04:34 ,404,23:47
+#,28,518,45:48,M20 - 29,88,TORONTO,338 / 0,Male,51:55,False,eg45d29cuhq64htx,AM,Anton Meier,04:34 ,405,22:32
+#,25,764,45:49,M20 - 29,89,TORONTO,339 / 0,Male,49:05,False,cpq2te4gq2svr26e,DC,Dong Yuan Chen,04:34 ,406,23:18
+#,51,992,45:50,F50 - 59,3,THORNHILL,67 / 0,Female,52:16,True,zhwhhq5m4scc9r67,JS,Jordie Seaton,04:34 ,407,23:14
+#,40,955,45:50,M40 - 49,64,TORONTO,340 / 0,Male,52:12,False,jsqh9whpw9vrgvmr,MP,Martin Pitel,04:34 ,408,22:46
+#,49,615,45:54,M40 - 49,65,TORONTO,341 / 0,Male,52:01,False,fwww44wkhysraqre,BT,Brent Taylor,04:35 ,409,23:01
+#,54,597,45:54,F50 - 59,4,TORONTO,68 / 0,Female,46:15,False,q7kacsdvsu7d3uvp,TS,Tara Sgroi,04:35 ,410,23:04
+#,35,565,45:55,M30 - 39,142,TORONTO,342 / 0,Male,47:52,False,j2eftb5xr7wpkyqz,RP,Rayon Poyser,04:35 ,411,
+#,37,475,45:56,M30 - 39,143,TORONTO,343 / 0,Male,49:09,False,m536r92zyctpyye6,MK,Mitch Kooistra,04:35 ,412,22:25
+#,28,376,45:57,M20 - 29,90,TORONTO,344 / 0,Male,49:09,False,n9xdmcjjaaphsvke,GC,Gal Cohen,04:35 ,413,22:43
+#,38,312,45:57,F30 - 39,24,TORONTO,69 / 0,Female,46:08,False,kec7a32np4uynyzk,KA,Katie Archibald,04:35 ,414,22:48
+#,24,521,45:58,M20 - 29,91,OTTAWA,345 / 0,Male,49:10,False,mqd9pc57nnu2hvuj,NM,Nathan Meraw,04:35 ,415,22:47
+#,34,645,45:58,M30 - 39,144,MARKHAM,346 / 0,Male,49:45,False,wxpwjaxd76c3xm54,JW,Jamie Wong,04:35 ,416,23:00
+#,32,721,45:59,M30 - 39,145,NORTH BAY,347 / 0,Male,52:01,False,aru7jwg2p2rdcqud,MB,Matthew Barr,04:35 ,417,23:01
+#,39,630,46:03,F30 - 39,25,TORONTO,70 / 0,Female,49:06,False,sr4uyh4a4cykxtmz,KV,Kristen Varley,04:36 ,418,22:50
+#,35,754,46:06,M30 - 39,146,TORONTO,348 / 0,Male,52:45,False,nhjtjkzdgmze6t7z,AC,Andres Carrillo,04:36 ,419,24:02
+#,45,392,46:07,F40 - 49,15,ETOBICOKE,71 / 0,Female,49:43,False,4nhr3udqxu2yx9en,JD,Janine Desroches,04:36 ,420,23:20
+#,38,390,46:07,M30 - 39,147,TORONTO,349 / 0,Male,49:45,False,ju2e7phucjp7hc5h,AD,Alexander Daviau,04:36 ,421,23:19
+#,53,579,46:08,M50 - 59,22,TORONTO,350 / 0,Male,52:18,False,rr7299hvtk77aw47,JR,Jason Roberts,04:36 ,422,23:00
+#,47,527,46:11,M40 - 49,66,OSHAWA,351 / 0,Male,49:38,False,ncbv5dytsqraqxzp,JM,James Munro,04:37 ,423,22:42
+#,30,433,46:12,F30 - 39,26,TORONTO,72 / 0,Female,52:20,False,3khnsq33ndg7s7wj,PG,Paige Graham,04:37 ,424,23:23
+#,50,570,46:13,M50 - 59,23,MISSISSAUGA,352 / 0,Male,49:35,False,9efpj7hm9s6v9ymq,DR,Daniel Reid,04:37 ,425,22:54
+#,36,1033,46:13,M30 - 39,148,TORONTO,353 / 0,Male,52:46,False,qr3vrckxydqv9zak,GT,Gareth Treanor,04:37 ,426,23:50
+#,30,2547,46:14,F30 - 39,27,TORONTO,73 / 0,Female,52:18,False,n2kxzgehnx956czm,MS,Mariia Soviak,04:37 ,427,23:17
+#,21,572,46:14,F20 - 29,20,MISSISSAUGA,74 / 0,Female,49:45,False,y6ch2adktg7nzu5k,AR,Alexis Remekie,04:37 ,428,23:19
+#,22,1700,46:16,F20 - 29,21,ELMVALE,75 / 0,Female,55:47,False,rsfkyf2jpg75ax7m,EM,Evelyn Macmillan Doupe,04:37 ,429,23:24
+#,32,402,46:16,M30 - 39,149,KITCHENER,354 / 0,Male,49:49,False,xzm4jgktqaxwtpt2,CD,Colin Dunn,04:37 ,430,23:13
+#,46,1005,46:23,F40 - 49,16,TORONTO,76 / 0,Female,49:25,False,sbpkm9ensuxx6xe5,AS,Amanda Sorsak,04:38 ,431,22:53
+#,28,2532,46:24,M20 - 29,92,WHITCHURCH-STOUFFVILLE,355 / 0,Male,49:58,False,nwxt5hpjx5qnrp6k,TM,Tanner McNeil,04:38 ,432,23:24
+#,28,587,46:25,M20 - 29,93,WATERDOWN,356 / 0,Male,49:58,False,7mnxbx4qkw3j9f5m,JS,Justin Salvucci,04:38 ,433,23:26
+#,37,18,46:26,M30 - 39,150,TORONTO,357 / 0,Male,49:37,False,hbc3yvj53jw7ws7k,MA,Mario Attanayake,04:38 ,434,21:53
+#,42,807,46:27,M40 - 49,67,TORONTO,358 / 0,Male,52:51,False,6uf3q6u3nx4n3md3,HF,Hugh Fraser,04:38 ,435,23:09
+#,41,789,46:27,M40 - 49,68,TORONTO,359 / 0,Male,49:57,False,vwkxcnh4xf92whfn,SE,Sean Earnshaw,04:38 ,436,23:16
+#,30,555,46:31,M30 - 39,151,TORONTO,360 / 0,Male,58:53,False,2afndhhcy6kfskhr,MP,Miguel Padolina,04:39 ,437,23:44
+#,29,556,46:35,M20 - 29,94,TORONTO,361 / 0,Male,49:44,False,2f5g2xqnptfyzvq4,BP,Bum Soo Park,04:39 ,438,23:14
+#,47,501,46:37,F40 - 49,17,STOUFFVILLE,77 / 0,Female,49:47,False,gjfcsgxyb7mx6vq5,KL,Kate Lopresti,04:39 ,439,23:09
+#,31,617,46:39,F30 - 39,28,TORONTO,78 / 0,Female,50:10,False,33fexnnj9uf73gha,HT,Holly Thompson,04:39 ,440,23:20
+#,32,650,46:39,F30 - 39,29,TORONTO,79 / 0,Female,50:06,False,vfqe9s396mfs6mew,JY,Jennifer Yoo,04:39 ,441,23:05
+#,29,1057,46:39,M20 - 29,95,TORONTO,362 / 0,Male,1:09:02,False,bzrzbxk2wrxgkyxp,BY,Branavan Yasabala,04:39 ,442,23:09
+#,31,1039,46:40,F30 - 39,30,TORONTO,80 / 0,Female,49:53,False,frx4w7quzwtsgs95,ZV,Zoe Villaruel,04:39 ,443,23:12
+#,50,768,46:40,M50 - 59,24,WOODBRIDGE,363 / 0,Male,50:33,False,v23gu9guq9kv3qju,CC,Charles Collins,04:39 ,444,23:01
+#,35,355,46:43,M30 - 39,152,TORONTO,364 / 0,Male,50:06,False,dy7urv92ktdzuycw,DC,Danny Cha,04:40 ,445,23:24
+#,54,202,46:44,F50 - 59,5,NOBLETON,81 / 0,Female,50:14,False,hsws5d6mh9adbyjw,MR,Meredith Risk,04:40 ,446,23:37
+#,32,449,46:47,F30 - 39,31,RICHMOND HILL,82 / 0,Female,53:02,False,5fn6jhpq7szmu4w9,CI,Candice Ip,04:40 ,447,23:20
+#,28,399,46:47,M20 - 29,96,LONDON,365 / 0,Male,50:09,False,ynwvjxtrqxcdjgws,BD,Ben Drummond,04:40 ,448,22:35
+#,25,47,46:50,M20 - 29,97,TORONTO,366 / 0,Male,49:54,False,kuu75emspuf6r4u6,EC,Ethan Chen,04:40 ,449,22:55
+#,34,995,46:51,M30 - 39,153,VAUGHAN,367 / 0,Male,53:08,False,5qa9pvpm7ht29vsu,PS,Paco Sermeno,04:41 ,450,23:24
+#,28,724,46:51,M20 - 29,98,TORONTO,368 / 0,Male,53:32,False,6g9mbu44j9yyufzh,YB,Yanis Bendjebbour,04:41 ,451,23:45
+#,38,302,46:52,M30 - 39,154,TORONTO,369 / 0,Male,53:14,False,2vd9ud5edbpwyfjc,AA,Aran Abujen,04:41 ,452,24:10
+#,52,432,46:52,M50 - 59,25,TORONTO,370 / 0,Male,49:56,False,nzzkkpksxewawy23,LG,Leyland Gordon,04:41 ,453,22:59
+#,26,799,46:53,F20 - 29,22,NEWMARKET,83 / 0,Female,56:06,False,a7y9kxqu35s6pvnc,RE,Rebeca Escobar,04:41 ,454,23:57
+#,32,963,46:54,F30 - 39,32,TORONTO,84 / 0,Female,53:11,False,gc5r7d3arf9y9kny,AQ,Aimee Quintana,04:41 ,455,23:41
+#,27,1562,46:57,M20 - 29,99,TORONTO,371 / 0,Male,53:20,False,5xzua9zuwauhtr79,VC,Vittorio Chiu,04:41 ,456,22:59
+#,99,2563,46:57,X1 - 99,2,,2,Unknown,47:01,True,unhek2jdqbbvxed4,UN,Unknown Name,04:41 ,457,23:43
+#,44,1311,46:58,F40 - 49,18,TORONTO,85 / 0,Female,53:06,False,wh4yqnwf9b5zaydn,SM,Susan Munn,04:41 ,458,23:24
+#,27,631,46:59,M20 - 29,100,SCARBOROUGH,372 / 0,Male,50:51,False,4jk9hpjskyq5uc9a,NV,Nathan Velasco,04:41 ,459,23:43
+#,30,780,46:59,F30 - 39,33,TORONTO,86 / 0,Female,53:07,False,eu756uhuxtbqpxzk,SD,Sneha Desai,04:41 ,460,23:41
+#,46,1147,47:00,M40 - 49,69,TORONTO,373 / 0,Male,56:06,False,7fhztnkkbkjzmp46,DC,Darren Cooney,04:41 ,461,24:13
+#,35,908,47:00,F30 - 39,34,TORONTO,87 / 0,Female,50:29,False,j6kwnckdqv9rjj2k,RM,Rebecca Jane McKee,04:41 ,462,23:43
+#,58,599,47:01,M50 - 59,26,GEORGETOWN,374 / 0,Male,50:13,False,ec7v423w4j4whj9n,MS,Miguel Sierra Bernal,04:42 ,463,23:30
+#,31,910,47:02,M30 - 39,155,TORONTO,375 / 0,Male,53:27,False,t74g4udutc6cxq9w,RM,Robert McLeod,04:42 ,464,23:58
+#,64,769,47:02,M60 - 69,6,TORONTO,376 / 0,Male,53:45,False,7sn4u2jkp966m24f,JC,John Corelli,04:42 ,465,23:54
+#,56,590,47:03,M50 - 59,27,STOUFFVILLE,377 / 0,Male,50:55,False,mjtuevdf4qj7r9vd,JS,Joseph Scheuring,04:42 ,466,23:40
+#,48,2536,47:03,M40 - 49,70,TORONTO,378 / 0,Male,50:34,False,ymm7y4ed3acqghc4,WN,Wojtek Nowak,04:42 ,467,24:13
+#,43,1040,47:03,M40 - 49,71,TORONTO,379 / 0,Male,53:32,False,ktm24rxm2fycpdm6,IV,Ivan Vlasichev,04:42 ,468,24:17
+#,29,307,47:05,M20 - 29,101,TORONTO,380 / 0,Male,59:51,False,4ku6v5q5tk5apcrh,GA,Gab Alviar,04:42 ,469,24:23
+#,45,906,47:06,M40 - 49,72,YORK,381 / 0,Male,50:29,False,9pekda5knx3qmygh,SM,Sean McGrady,04:42 ,470,23:27
+#,24,455,47:07,F20 - 29,23,TORONTO,88 / 0,Female,50:20,False,6wkpknjmh7qympck,EJ,Erika Johnson,04:42 ,471,23:18
+#,29,512,47:07,F20 - 29,24,TORONTO,89 / 0,Female,53:13,False,stp2tnh3smsvwxa5,MM,Maddy McLaren,04:42 ,472,23:37
+#,35,504,47:08,M30 - 39,156,TORONTO,382 / 0,Male,51:01,False,cqspspvn3e7mwc9z,SM,Stephen Macleod,04:42 ,473,23:32
+#,29,978,47:08,M20 - 29,102,TORONTO,383 / 0,Male,53:26,False,a374azvtfkgcw6tm,AR,Alec Rogers,04:42 ,474,23:28
+#,44,1259,47:08,M40 - 49,73,SCARBOROUGH,384 / 0,Male,53:23,False,77wruz35qqc9ygux,KL,Kevin Larose,04:42 ,475,23:25
+#,27,1255,47:09,M20 - 29,103,TORONTO,385 / 0,Male,53:40,False,7s4wkxbz2d5mcbn9,JK,Jawahar Sriram Kumar,04:42 ,476,23:51
+#,39,404,47:09,M30 - 39,157,TORONTO,386 / 0,Male,53:21,False,hr932zvvgmjjdjc7,ME,Michael Egan,04:42 ,477,23:27
+#,15,228,47:10,M1 - 19,13,TORONTO,387 / 0,Male,47:32,False,vsya2yjwzzy9juf2,JS,Joseph Skillicorn,04:42 ,478,21:33
+#,42,471,47:11,F40 - 49,19,TORONTO,90 / 0,Female,50:34,False,bdvky5zcu73xpb9s,AK,Ana-Maria Klizs,04:43 ,479,23:24
+#,37,520,47:11,M30 - 39,158,MISSISSAUGA,388 / 0,Male,50:44,False,qmgcrrcx276j3gcd,MM,Mark Mendoza,04:43 ,480,24:07
+#,36,1337,47:12,F30 - 39,35,TORONTO,91 / 0,Female,53:49,False,pka4ppxstpmufqnc,JP,Julianne Proniuk,04:43 ,481,23:47
+#,47,411,47:13,F40 - 49,20,TORONTO,92 / 0,Female,50:19,False,n64vvcrr6xr5vu57,CF,Carmen Felix,04:43 ,482,23:23
+#,18,524,47:15,F1 - 19,1,BRAMPTON,93 / 0,Female,50:34,True,g5zrhymhuemxvdwd,MM,Madison Molina,04:43 ,483,23:55
+#,43,1016,47:15,F40 - 49,21,BRAMPTON,94 / 0,Female,53:20,False,vpdph2ueaubxybe9,PS,Pamela Sweeney,04:43 ,484,23:30
+#,34,515,47:16,M30 - 39,159,TORONTO,389 / 0,Male,56:35,False,a7sz7whjedwjqpqy,WM,Wesley McPherson,04:43 ,485,23:32
+#,42,903,47:16,F40 - 49,22,TORONTO,95 / 0,Female,50:47,False,srjd7n3qtcyaqjm5,JM,Jessica Martin,04:43 ,486,23:30
+#,35,481,47:17,M30 - 39,160,TORONTO,390 / 0,Male,50:37,False,r3jgwscf3zpshjwk,BL,Ben Law,04:43 ,487,23:17
+#,43,395,47:17,M40 - 49,74,TORONTO,391 / 0,Male,50:37,False,b2gb597ptjaha4gg,RD,Robin Djuita,04:43 ,488,23:15
+#,32,1178,47:19,M30 - 39,161,TORONTO,392 / 0,Male,51:05,False,hvxgsfj5p6rsnbua,CF,Conor Flynn,04:43 ,489,23:23
+#,42,954,47:20,F40 - 49,23,BRAMPTON,96 / 0,Female,53:50,False,gy7zuuvuanur7d6e,DP,Dominika Pilewska,04:43 ,490,23:58
+#,37,1266,47:25,M30 - 39,162,TORONTO,393 / 0,Male,50:48,False,w7266s6ghxcgfn4e,YL,Yoontaek Lee,04:44 ,491,23:41
+#,38,505,47:27,M30 - 39,163,TORONTO,394 / 0,Male,50:43,False,sqaktghzfwnhj5jb,TM,Tom Maidwell,04:44 ,492,23:35
+#,18,2503,47:27,F1 - 19,2,MISSISSAUGA,97 / 0,Female,50:45,True,qzv2frkdttf5rn22,MB,Megan Bellerby,04:44 ,493,23:18
+#,61,934,47:30,M60 - 69,7,GUELPH,395 / 0,Male,53:39,False,gs6wqphrx35j5abw,RN,Robert Nespolo,04:44 ,494,23:46
+#,39,529,47:31,M30 - 39,164,BURLINGTON,396 / 0,Male,50:49,False,95xp5xsmv24hv2w9,TM,Tyler Murray,04:45 ,495,23:45
+#,25,474,47:31,F20 - 29,25,TORONTO,98 / 0,Female,56:32,False,v4fakw5mdrzdvvvg,JK,Jesse Kluck,04:45 ,496,23:37
+#,99,2566,47:32,X1 - 99,3,,3,Unknown,56:39,True,dbw4dy7tv5gm47bq,UN,Unknown Name,04:45 ,497,23:42
+#,50,1101,47:32,M50 - 59,28,TORONTO,397 / 0,Male,54:03,False,uwp2h9a4ygk9ntut,FA,Fabien Adam,04:45 ,498,23:50
+#,34,848,47:33,F30 - 39,36,TORONTO,99 / 0,Female,53:53,False,csqts42rysd4nkgk,MJ,Morgan Jones,04:45 ,499,23:53
+#,38,928,47:35,M30 - 39,165,TORONTO,398 / 0,Male,53:59,False,e33emjxzkfysz5wr,DM,Damien Moule,04:45 ,500,23:34
+#,20,332,47:36,M20 - 29,104,BOWMANVILLE,399 / 0,Male,50:57,False,t3h7zfuuut25hu6u,RB,Ryan Bordun,04:45 ,501,22:43
+#,34,511,47:36,M30 - 39,166,MEAFORD,400 / 0,Male,50:39,False,heg45rbsrkr699qe,RM,Ryan McKey,04:45 ,502,24:11
+#,31,812,47:36,F30 - 39,37,MISSISSAUGA,100 / 0,Female,54:09,False,hde3u3vgffd4ru9j,GG,Gabriella Galvao-Nunes,04:45 ,503,23:52
+#,38,513,47:38,M30 - 39,167,TORONTO,401 / 0,Male,50:50,False,dsqfx5kukvyk27gr,BM,Bradley McLean,04:45 ,504,22:53
+#,41,980,47:38,F40 - 49,24,TORONTO,101 / 0,Female,51:00,False,9ck2bdxbndz9rvx6,MR,Mary-Kate Rose,04:45 ,505,23:32
+#,33,855,47:39,M30 - 39,168,MISSISSAUGA,402 / 0,Male,53:41,False,fyawnb27dnfrm477,AK,Alac Kim,04:45 ,506,24:29
+#,51,1114,47:40,M50 - 59,29,TORONTO,403 / 0,Male,57:22,False,hngtkwxv363h3w4j,OB,Omar Becerril,04:45 ,507,24:49
+#,26,484,47:41,M20 - 29,105,NANAIMO,404 / 0,Male,54:06,False,g73gpqje6dbjvbmc,TL,Thomas Leaf,04:46 ,508,25:44
+#,25,735,47:41,F20 - 29,26,WINDSOR,102 / 0,Female,54:02,False,u9wvzjyk4u7qzz4u,MB,Mandy Brunet,04:46 ,509,23:55
+#,57,198,47:43,M50 - 59,30,TORONTO,405 / 0,Male,48:04,False,zyfqwtakgkgrrfhm,KR,Karim Rahim,04:46 ,510,22:25
+#,45,843,47:44,F40 - 49,25,TORONTO,103 / 0,Female,50:58,False,3rzg6dkt33s4hjjm,NH,Nadya Hrycak,04:46 ,511,23:47
+#,49,844,47:46,M40 - 49,75,TORONTO,406 / 0,Male,54:08,False,qe99zmrhr94u2frn,TH,Tai Huynh,04:46 ,512,24:30
+#,28,360,47:47,F20 - 29,27,TORONTO,104 / 0,Female,50:53,False,tb24zqdk9fv9adrf,SC,Sondra Chen,04:46 ,513,23:09
+#,27,742,47:48,F20 - 29,28,TORONTO,105 / 0,Female,53:50,False,743xce7f3pzz5d9z,MB,Madeline Buzzi,04:46 ,514,23:36
+#,56,466,47:51,M50 - 59,31,EAST YORK,407 / 0,Male,51:09,False,nrgh42sjydtyd4ur,JK,Jack Kilislian,04:47 ,515,23:55
+#,68,1017,47:51,M60 - 69,8,COLLINGWOOD,408 / 0,Male,54:02,False,375hz4fwrhzjk9nk,AS,Andy Sykes,04:47 ,516,24:44
+#,57,353,47:51,F50 - 59,6,TORONTO,106 / 0,Female,51:11,False,ex2bjycerxywn5x7,NC,Nancy Catton,04:47 ,517,23:48
+#,31,150,47:55,M30 - 39,169,BRAMPTON,409 / 0,Male,1:07:52,False,w56v7w9kt2xnuph4,PM,Parvesh Maraj,04:47 ,518,24:15
+#,31,616,47:57,F30 - 39,38,TORONTO,107 / 0,Female,54:22,False,qrdyz3h25mf3ve33,GT,Gabrielle Terry,04:47 ,519,23:49
+#,52,874,47:58,M50 - 59,32,TORONTO,410 / 0,Male,54:25,False,4gpfceu4cmt4y3ku,ML,Martin Leclair,04:47 ,520,24:22
+#,29,725,47:59,F20 - 29,29,TORONTO,108 / 0,Female,54:05,False,e97jvzqjfkd4excf,GB,Giulia Benic,04:47 ,521,23:55
+#,40,1557,48:00,M40 - 49,76,TORONTO,411 / 0,Male,54:33,False,4pc6m9ggp7bksaj6,JC,Jonathan Chan,04:47 ,522,24:04
+#,25,926,48:00,F20 - 29,30,NORTH YORK,109 / 0,Female,54:22,False,zhf7bvnrguzgawgh,MM,Maria Morgovsky,04:47 ,523,23:56
+#,26,1701,48:01,M20 - 29,106,MISSISSAUGA,412 / 0,Male,54:16,False,ptcz6mbkjyv22cx6,ZM,Zaid Malik,04:48 ,524,23:44
+#,27,454,48:02,F20 - 29,31,AURORA,110 / 0,Female,51:05,False,zdc4qp9q9z2a5wha,MJ,Molly Johnson,04:48 ,525,24:08
+#,23,1170,48:02,F20 - 29,32,TORONTO,111 / 0,Female,54:44,False,6pz97nan6qwgyghb,AD,Ana Duvnjak,04:48 ,526,24:12
+#,26,814,48:03,F20 - 29,33,TORONTO,112 / 0,Female,54:45,False,bhgja45dbpvynwe3,SG,Samantha Gillen,04:48 ,527,23:17
+#,34,1214,48:04,M30 - 39,170,MISSISSAUGA,413 / 0,Male,54:26,False,2dsjzb7wdtrajrk3,EH,Edin Hasanbasic,04:48 ,528,24:27
+#,43,644,48:06,M40 - 49,77,MARKHAM,414 / 0,Male,51:14,False,dcuasrzhextrymac,AW,Albert Wong,04:48 ,529,23:51
+#,26,759,48:07,M20 - 29,107,SANFORD,415 / 0,Male,54:28,False,u4uvhdv5xh272wwh,MC,Marcus Chan,04:48 ,530,23:35
+#,35,867,48:08,F30 - 39,39,TORONTO,113 / 0,Female,51:47,False,7apkhsmv2x3rh27c,JL,Janet Lam,04:48 ,531,24:09
+#,47,949,48:09,M40 - 49,78,ACTON,416 / 0,Male,54:28,False,nnryjqq5m2wg993n,SP,Stephen Penner,04:48 ,532,23:31
+#,34,994,48:10,F30 - 39,40,TORONTO,114 / 0,Female,54:17,False,rt3jysc5e4kqvk6m,KS,Kristen Seaton,04:48 ,533,24:31
+#,26,593,48:10,F20 - 29,34,TORONTO,115 / 0,Female,54:17,False,buw3phqbygzf72kh,HS,Hailley Seed,04:48 ,534,24:37
+#,43,430,48:12,M40 - 49,79,TORONTO,417 / 0,Male,54:19,False,r7xxxunsne4qys5y,AG,Aj Goodman,04:49 ,535,23:53
+#,46,613,48:13,M40 - 49,80,OAKVILLE,418 / 0,Male,51:46,False,yks2q64q6ku3fm54,RT,Ray Tamondong,04:49 ,536,24:07
+#,34,429,48:13,M30 - 39,171,TORONTO,419 / 0,Male,51:40,False,fxaz4rew4auaghvn,JG,Jameson Glosnek,04:49 ,537,23:53
+#,33,1687,48:15,M30 - 39,172,TORONTO,420 / 0,Male,55:02,False,feqjybsyu6br9wgc,ML,Michael Li,04:49 ,538,24:30
+#,35,500,48:15,M30 - 39,173,TORONTO,421 / 0,Male,1:00:38,False,b2zjx5sryut5ypd4,WL,William Liu,04:49 ,539,24:07
+#,25,882,48:16,F20 - 29,35,TORONTO,116 / 0,Female,54:56,False,6hq42w6z96kqk4fd,IL,Isabella Li,04:49 ,540,24:39
+#,30,786,48:16,F30 - 39,41,NORTH YORK,117 / 0,Female,54:38,False,epggr4ssxpdpuyrk,ED,Elysea Ducusin,04:49 ,541,24:35
+#,41,805,48:16,F40 - 49,26,TORONTO,118 / 0,Female,54:52,False,3tcchky3j9frujj4,VF,Vanessa Fleguel,04:49 ,542,23:54
+#,31,530,48:17,F30 - 39,42,GUELPH,119 / 0,Female,51:51,False,rnsdy4v5v7aw3jxa,ZN,Zoe Nandorfy-Fischlin,04:49 ,543,23:52
+#,51,603,48:18,M50 - 59,33,TORONTO,422 / 0,Male,51:19,False,yq6crb7erasxc3cx,ES,Erik Sjoholm,04:49 ,544,23:20
+#,30,1025,48:19,F30 - 39,43,TORONTO,120 / 0,Female,54:48,False,3g6zqz6qgbrryswj,CT,Celina Thi,04:49 ,545,24:10
+#,28,531,48:19,F20 - 29,36,GUELPH,121 / 0,Female,51:53,False,r954qj6752qqxyvb,EN,EsmÉ Nandorfy-Fischlin,04:49 ,546,23:56
+#,27,1123,48:22,F20 - 29,37,TORONTO,122 / 0,Female,54:31,False,csqkdp3nsmaajrbt,MB,Molly Bouchard,04:50 ,547,24:00
+#,50,1137,48:22,M50 - 59,34,TORONTO,423 / 0,Male,54:23,False,unqgnbxfent5vqp2,CC,Chris Casey,04:50 ,548,24:27
+#,21,797,48:22,M20 - 29,108,PORT PERRY,424 / 0,Male,54:53,False,9ngapqggc943knpc,ZE,Zach Empringham,04:50 ,549,23:46
+#,33,984,48:23,F30 - 39,44,TORONTO,123 / 0,Female,54:55,False,cyjz6yhcfs7wb7mp,SR,Stephanie Ross,04:50 ,550,24:51
+#,27,1102,48:24,M20 - 29,109,VAUGHAN,425 / 0,Male,51:37,False,7r44pj7jqbr67akg,SA,Saad Ahmed,04:50 ,551,23:13
+#,48,798,48:25,M40 - 49,81,MARKHAM,426 / 0,Male,57:27,False,3947sjgk2qcqest7,ME,Milan Ernjakovic,04:50 ,552,24:16
+#,26,760,48:27,M20 - 29,110,TORONTO,427 / 0,Male,55:14,False,zzdvnj2hmrjqxne5,AC,Anurudran Chandrasekaram,04:50 ,553,24:54
+#,40,1008,48:30,M40 - 49,82,TORONTO,428 / 0,Male,54:49,False,mzwdx2smre4nnd7q,MS,Mike Squizzato,04:50 ,554,23:37
+#,41,905,48:30,F40 - 49,27,TORONTO,124 / 0,Female,54:38,False,m7zg9r7zep6bkwzk,SM,Shelly McGown,04:50 ,555,24:16
+#,29,2525,48:31,F20 - 29,38,TORONTO,125 / 0,Female,54:41,False,97e7b7gjw5ju9hsk,CK,Cassie Knowles-Grainger,04:51 ,556,24:29
+#,71,350,48:32,M70 - 79,1,TORONTO,429 / 0,Male,51:53,True,bucacyx5xytfhfyx,IC,Ian Carter,04:51 ,557,24:21
+#,34,706,48:32,M30 - 39,174,TORONTO,430 / 0,Male,54:48,False,kaukmtvvkvdzasjh,KA,Kshitij Ahuja,04:51 ,558,24:48
+#,31,1031,48:33,M30 - 39,175,TORONTO,431 / 0,Male,57:50,False,xc9hwn4exursushr,HT,Henry Tran,04:51 ,559,24:44
+#,62,1012,48:36,F60 - 69,1,TORONTO,126 / 0,Female,54:55,True,b33g6bkxn37eq5xr,TS,Tricia Stevens,04:51 ,560,24:26
+#,43,800,48:36,F40 - 49,28,TORONTO,127 / 0,Female,55:03,False,a2vbk2qtrpabhzes,JE,Jocie Espinoza,04:51 ,561,24:55
+#,60,771,48:36,M60 - 69,9,TORONTO,432 / 0,Male,51:54,False,ay69e6zb65fhhpdj,AC,Andrew Crerar,04:51 ,562,23:35
+#,23,277,48:39,M20 - 29,111,NEWMARKET,433 / 0,Male,52:09,False,xsnejezng2m3bcv7,SY,Samuel Yeung,04:51 ,563,23:36
+#,23,420,48:39,M20 - 29,112,MARKHAM,434 / 0,Male,52:09,False,p34prahpnq2cpssz,HG,Harrison Gao,04:51 ,564,23:37
+#,61,562,48:40,M60 - 69,10,TORONTO,435 / 0,Male,51:58,False,a36zx6cdv4ne4mus,SP,Steve Pimentel,04:51 ,565,22:52
+#,45,2521,48:41,F40 - 49,29,TORONTO,128 / 0,Female,55:14,False,cjfnkhkbavutz7yw,NK,Neha Kapileshwarker,04:52 ,566,24:41
+#,47,407,48:41,F40 - 49,30,TORONTO,129 / 0,Female,55:28,False,2humevad9pe9gru3,ZE,Zuzana Eperjesi,04:52 ,567,24:54
+#,47,614,48:42,F40 - 49,31,TORONTO,130 / 0,Female,55:28,False,vdg93eguwjn2a9fy,TT,Tanja Taylor,04:52 ,568,24:58
+#,44,412,48:42,M40 - 49,83,TORONTO,436 / 0,Male,54:46,False,tcv439z45qyds9t4,KF,Kevin Ferreira,04:52 ,569,24:37
+#,52,2509,48:43,M50 - 59,35,TORONTO,437 / 0,Male,55:36,False,qh6jnvzsanhnxp3a,GD,Glenn Davis,04:52 ,570,24:30
+#,33,1245,48:43,M30 - 39,176,NEWMARKET,438 / 0,Male,1:04:03,False,akjf6dcxbevtmg96,AK,Avery Kirke,04:52 ,571,25:44
+#,15,2187,48:43,F1 - 19,3,TORONTO,131 / 0,Female,1:00:45,True,je9f3mmjqhvrce6r,GH,Gwen Hughes,04:52 ,572,24:42
+#,51,998,48:43,M50 - 59,36,TORONTO,439 / 0,Male,55:36,False,rf7v6m99fhb4r9zh,DS,Dave Shultz,04:52 ,573,24:32
+#,35,592,48:44,M30 - 39,177,TORONTO,440 / 0,Male,55:26,False,amyxtpk9jza3gbvh,RS,Rudi Seckel,04:52 ,574,24:46
+#,43,803,48:45,F40 - 49,32,TORONTO,132 / 0,Female,52:06,False,f5f5ajn3mp5tp6a9,GF,Gwen Feeny,04:52 ,575,24:44
+#,46,983,48:47,M40 - 49,84,TORONTO,441 / 0,Male,54:53,False,79d7b5vwbc4tqvym,JR,James Ross,04:52 ,576,24:14
+#,22,1400,48:47,M20 - 29,113,RICHMOND HILL,442 / 0,Male,57:57,False,7kjuyba5ak4pdrwx,JW,Justin Wong,04:52 ,577,25:08
+#,34,748,48:47,M30 - 39,178,TORONTO,443 / 0,Male,55:00,False,bsdrhxjmag7gzq3d,DC,Daniel Carey,04:52 ,578,24:05
+#,33,1294,48:47,M30 - 39,179,TORONTO,444 / 0,Male,55:17,False,mavj49tb7ghqr2uw,TM,Tom McBride Blackmore,04:52 ,579,24:33
+#,43,1233,48:47,M40 - 49,85,TORONTO,445 / 0,Male,57:50,False,mygrfe7vufexbmdd,DJ,Dane Jensen,04:52 ,580,24:02
+#,30,761,48:48,F30 - 39,45,AURORA,133 / 0,Female,54:50,False,3xqkh7zfmsgu59n7,AC,Alex Chapman,04:52 ,581,24:30
+#,35,1320,48:51,M30 - 39,180,WHITCHURCH-STOUFFVILLE,446 / 0,Male,58:24,False,et66vbjhc322wqa9,AO,Ahmad Osmane,04:53 ,582,24:29
+#,27,802,48:51,F20 - 29,39,TORONTO,134 / 0,Female,54:59,False,yhzzptgdpyusggeb,VE,Victoria Esterhammer,04:53 ,583,24:35
+#,22,974,48:52,F20 - 29,40,WHITBY,135 / 0,Female,55:18,False,mwnfbsttw6jgwvyn,PR,Paige Robinson,04:53 ,584,24:26
+#,31,1403,48:53,M30 - 39,181,TORONTO,447 / 0,Male,58:01,False,t4duub2y4huzs4zv,DW,Daniel Wright,04:53 ,585,24:54
+#,27,539,48:54,M20 - 29,114,TORONTO,448 / 0,Male,55:02,False,6j9jypqbvkpvmu4m,JN,Jay Nguyen,04:53 ,586,24:10
+#,32,785,48:55,M30 - 39,182,TORONTO,449 / 0,Male,55:42,False,dfvdkjq9uz2gxvks,CD,Carlo Duay,04:53 ,587,24:35
+#,47,1395,48:56,F40 - 49,33,TORONTO,136 / 0,Female,55:32,False,hgrrdjtujn2bpvth,CW,Cheryl Whittam,04:53 ,588,24:40
+#,41,1837,48:56,F40 - 49,34,TORONTO,137 / 0,Female,55:31,False,7j6396pgaz3f4h7s,RW,Rebecca Wallace,04:53 ,589,24:44
+#,54,586,48:56,M50 - 59,37,TORONTO,450 / 0,Male,52:16,False,w2nbq24tynnxkv4j,DS,Duncan Salisbury,04:53 ,590,23:42
+#,29,1164,48:57,M20 - 29,115,TORONTO,451 / 0,Male,57:58,False,4xajw5g4u6zzqgzy,JD,Jerry Deng,04:53 ,591,23:46
+#,28,654,48:58,F20 - 29,41,TORONTO,138 / 0,Female,55:21,False,egd4xsvmk3kkqc3c,JZ,Julia Ziman,04:53 ,592,24:49
+#,38,915,48:58,M30 - 39,183,TORONTO,452 / 0,Male,55:32,False,axvhd95qpdp59wmq,WM,William Meyer,04:53 ,593,25:17
+#,48,788,48:58,M40 - 49,86,TORONTO,453 / 0,Male,55:09,False,zkgatfmrqwvee5my,CE,Chris Earle,04:53 ,594,24:46
+#,32,2558,48:59,M30 - 39,184,TORONTO,454 / 0,Male,55:53,False,nwv52bkr25kbg9mh,DG,Daniel Giffen,04:53 ,595,25:11
+#,30,702,48:59,M30 - 39,185,TORONTO,455 / 0,Male,55:44,False,34sxptnem93beaub,ZA,Zaid Abid,04:53 ,596,25:19
+#,47,731,49:02,M40 - 49,87,TORONTO,456 / 0,Male,55:18,False,szs2nyvw356u6xks,TB,Tim Boyce,04:54 ,597,24:36
+#,21,981,49:03,F20 - 29,42,HAMILTON,139 / 0,Female,55:16,False,9hw9f4k7ce9s3wju,NR,Nancy Paris Rosen,04:54 ,598,24:36
+#,38,1290,49:06,F30 - 39,46,TORONTON,140 / 0,Female,58:19,False,ghcfqrb4p3g9xfh6,CM,Christina Matta,04:54 ,599,24:42
+#,24,1134,49:08,M20 - 29,116,RICHMOND HILL,457 / 0,Male,58:18,False,cwruav7b7zq7c9xr,AC,Alfonso Canicosa,04:54 ,600,25:06
+#,25,818,49:09,M20 - 29,117,TORONTO,458 / 0,Male,55:41,False,dewk23mcrvfb97nm,CG,Charlie Goodman,04:54 ,601,24:36
+#,51,1182,49:09,F50 - 59,7,TORONTO,141 / 0,Female,55:28,False,hh7eczxz7sbptc9f,DF,Dylan Friedmann,04:54 ,602,25:11
+#,32,999,49:09,M30 - 39,186,TORONTO,459 / 0,Male,55:23,False,t7qpjkdd79u66pu7,JS,James Sinclair,04:54 ,603,25:00
+#,32,1030,49:10,M30 - 39,187,TORONTO,460 / 0,Male,55:38,False,ndxcfyketczv65jx,TT,Trevor Towstego,04:54 ,604,24:53
+#,30,959,49:10,,,TORONTO,1,Non-binary,55:28,True,957qpkb6exymcte4,SP,Savannah Pulfer,04:54 ,605,24:31
+#,53,1221,49:10,F50 - 59,8,TORONTO,142 / 0,Female,58:11,False,ck9eqk3qvsvpkv2w,LH,Laura Horwitz,04:54 ,606,25:06
+#,54,885,49:11,M50 - 59,38,TORONTO,461 / 0,Male,55:35,False,st9x7drmr4cv6v3z,ML,Michael Lin,04:55 ,607,25:06
+#,66,957,49:11,M60 - 69,11,KING CITY,462 / 0,Male,55:24,False,u6gb5s5ncq4drd2r,GP,Greg Poulis,04:55 ,608,25:05
+#,33,2553,49:11,F30 - 39,47,TORONTO,143 / 0,Female,52:48,False,avax7adfgx9nbtq3,SW,Sydney Wright,04:55 ,609,24:23
+#,27,2548,49:12,M20 - 29,118,TORONTO,463 / 0,Male,52:48,False,k7shrbnusza52fmb,CS,Christopher Spudic,04:55 ,610,24:19
+#,31,912,49:13,M30 - 39,188,TORONTO,464 / 0,Male,55:36,False,tenvt254pun3wzth,CM,Christy McMorrow,04:55 ,611,24:22
+#,38,1344,49:13,M30 - 39,189,MILTON,465 / 0,Male,56:05,False,unkddtt9fc9m57hf,SR,Samuel Rocha,04:55 ,612,25:03
+#,65,872,49:14,M60 - 69,12,TORONTO,466 / 0,Male,55:33,False,pysfme6hg4m3mywn,GL,Gerald Lazare,04:55 ,613,24:49
+#,28,962,49:14,M20 - 29,119,MISSISSAUGA,467 / 0,Male,55:15,False,34ennvqayh2hqc5g,RQ,Rodney Quinsay,04:55 ,614,24:27
+#,28,1314,49:14,M20 - 29,120,TORONTO,468 / 0,Male,59:05,False,w4rjkjr6tju3hccn,JN,Jack Naylor,04:55 ,615,24:47
+#,26,428,49:14,M20 - 29,121,TORONTO,469 / 0,Male,1:01:52,False,h6kk2kqdqpjwykvb,JG,Jeremy Glied-Beliak,04:55 ,616,25:48
+#,13,941,49:16,F1 - 19,4,TORONTO,144 / 0,Female,55:37,False,v4snzbemqzkhqzxe,AO,Adelaide Osborne,04:55 ,617,24:47
+#,39,1197,49:16,M30 - 39,190,TORONTO,470 / 0,Male,55:36,False,wqwm5hgxnm7q6wrc,SG,Steve Gougeon,04:55 ,618,24:43
+#,57,326,49:16,M50 - 59,39,BRAMPTON,471 / 0,Male,55:48,False,792frpxhy3cjnyhg,WB,Wayne Bethel,04:55 ,619,24:49
+#,32,1386,49:16,M30 - 39,191,TORONTO,472 / 0,Male,55:29,False,jntqenkvemxybtc6,FV,Federico Vargas,04:55 ,620,24:52
+#,34,450,49:17,M30 - 39,192,MISSISSAUGA,473 / 0,Male,52:36,False,pdfaf2g7ur7j2gvs,IJ,Inayathullah Jafar Ali,04:55 ,621,24:09
+#,51,1054,49:18,F50 - 59,9,TORONTO,145 / 0,Female,55:30,False,7rmrgrxkyaqrjv9r,TW,Teri Worthington Coombs,04:55 ,622,25:09
+#,49,1223,49:19,M40 - 49,88,TORONTO,474 / 0,Male,58:31,False,rcfwcm7utkpthffz,UI,Ubirata Ignacio,04:55 ,623,25:19
+#,29,1274,49:21,M20 - 29,122,TORONTO,475 / 0,Male,58:58,False,pbt99rrwzpcgz4m3,BL,Ben Liu,04:56 ,624,24:59
+#,47,1023,49:21,M40 - 49,89,MISSISSAUGA,476 / 0,Male,55:52,False,qqyyu4um4hnxhat9,TT,Tarek Tawfik,04:56 ,625,24:43
+#,26,1375,49:24,M20 - 29,123,AURORA,477 / 0,Male,1:01:49,False,6hy6jvp39rrz9au5,TT,Tyler Thomas,04:56 ,626,25:19
+#,31,1160,49:25,M30 - 39,193,TORONTO,478 / 0,Male,56:06,False,reeexzmqw9k5muyb,TD,Thomas Davies,04:56 ,627,24:29
+#,45,880,49:25,F40 - 49,35,TORONTO,146 / 0,Female,56:13,False,2a9dz93qyhk5b4ea,KL,Kirsten Lewis,04:56 ,628,24:49
+#,34,876,49:25,F30 - 39,48,TORONTO,147 / 0,Female,55:34,False,76gppyv9uts99frt,CL,Cecile Lee,04:56 ,629,24:29
+#,30,857,49:25,M30 - 39,194,PORT ROWAN,479 / 0,Male,55:41,False,hq97h55f6nzezph5,TK,Tanner Kirkby,04:56 ,630,24:48
+#,34,830,49:26,M30 - 39,195,TORONTO,480 / 0,Male,55:45,False,jcz4p6w3yc7yvjvu,DG,De Chane Guiseppi,04:56 ,631,24:28
+#,27,1060,49:26,M20 - 29,124,RICHMOND HILL,481 / 0,Male,56:07,False,f522pfgc5m9pfdqa,MY,Maurice Yu,04:56 ,632,24:42
+#,35,1168,49:27,M30 - 39,196,TORONTO,482 / 0,Male,1:05:12,False,q5g5amwar76pxfe9,JD,Jose Dimaculangan,04:56 ,633,25:12
+#,30,960,49:31,M30 - 39,197,SCARBOROUGH,483 / 0,Male,55:43,False,bycbv7927uvvrxrg,RP,Ronwell Pusong,04:57 ,634,24:57
+#,30,756,49:31,F30 - 39,49,TORONTO,148 / 0,Female,55:42,False,9upy52m5rp7aw7x3,SC,Stephanie Cassese,04:57 ,635,24:51
+#,30,357,49:32,M30 - 39,198,GRIMSBY,484 / 0,Male,55:45,False,b4qwqagcbz4zwxaf,CC,Cameron Chappel,04:57 ,636,24:57
+#,27,1410,49:33,F20 - 29,43,TORONTO,149 / 0,Female,57:02,False,9tpybs4q55v9ea7x,ZZ,Zoe Zhang,04:57 ,637,25:06
+#,25,509,49:34,M20 - 29,125,TORONTO,485 / 0,Male,55:43,False,32tbm9cqkdu44qjg,EM,Ewan McIntyre,04:57 ,638,24:26
+#,47,1374,49:34,M40 - 49,90,TORONTO,486 / 0,Male,58:49,False,rvy7dgwvzkxxrmzv,NT,Nick Taylor,04:57 ,639,25:17
+#,67,1190,49:35,F60 - 69,2,AURORA,150 / 0,Female,55:47,True,tywgpxctqy72rwdb,CG,Christine Gardner,04:57 ,640,24:55
+#,26,1021,49:38,M20 - 29,126,RICHMOND HILL,487 / 0,Male,58:54,False,4e23ux4ndraaejmj,DT,Dylan Tarascio,04:57 ,641,25:04
+#,26,865,49:38,F20 - 29,44,TORONTO,151 / 0,Female,53:01,False,9tyt4kc9d333msx6,LK,Linara Kulishova,04:57 ,642,24:27
+#,27,977,49:41,M20 - 29,127,TORONTO,488 / 0,Male,56:27,False,h5yjueg34sf5ek4s,AR,Alexander Rodrigues,04:58 ,643,24:49
+#,33,853,49:41,F30 - 39,50,ELORA,152 / 0,Female,56:30,False,mb69em5wy3r2nnyj,EK,Erica Kennedy,04:58 ,644,24:44
+#,30,816,49:41,M30 - 39,199,TORONTO,489 / 0,Male,56:23,False,6xbmxguexmgqcr2x,SG,Sebastian Gomez,04:58 ,645,25:12
+#,25,378,49:42,M20 - 29,128,VAUGHAN,490 / 0,Male,53:30,False,mquhxgj6htxmzmws,LC,Lucas Colucci,04:58 ,646,23:49
+#,45,719,49:43,M40 - 49,91,TORONTO,491 / 0,Male,56:04,False,xsrajz5sswswhsb2,DB,David Bale,04:58 ,647,25:02
+#,30,1048,49:43,F30 - 39,51,TORONTO,153 / 0,Female,55:54,False,dphpm2zw4vy6t7r2,SW,Shannon Whitaker,04:58 ,648,24:52
+#,43,1124,49:43,F40 - 49,36,TORONTO,154 / 0,Female,58:46,False,bggt9t3wnmfqtsyc,FB,Fiona Boyd Remington,04:58 ,649,
+#,48,2031,49:43,M40 - 49,92,TORONTO,492 / 0,Male,58:46,False,6jehjxbhs7rzuztx,MM,Matt Mulholland,04:58 ,650,25:10
+#,39,738,49:45,M30 - 39,200,ETOBICOKE,493 / 0,Male,56:09,False,tftnqfs3fzsqnkzj,RB,Ranko Bulatovic,04:58 ,651,24:41
+#,41,1260,49:46,M40 - 49,93,TORONTO,494 / 0,Male,56:01,False,qwj9pwsgmkk4hkk4,AL,Alvin Lau,04:58 ,652,25:07
+#,39,536,49:47,M30 - 39,201,TORONTO,495 / 0,Male,56:15,False,4d74rvr359jvy4r4,DN,David Nespolo,04:58 ,653,24:30
+#,40,421,49:47,M40 - 49,94,OAKVILLE,496 / 0,Male,53:14,False,u947pf3dgfekqjqe,RG,Raul Garcia Cisneros,04:58 ,654,24:20
+#,37,996,49:48,F30 - 39,52,TORONTO,155 / 0,Female,56:11,False,fezsszvfycmbx5x2,BS,Bryn Sexton,04:58 ,655,24:30
+#,15,408,49:49,F1 - 19,5,TORONTO,156 / 0,Female,53:05,False,vum5v465bydk6bwu,PE,Plum Errett,04:58 ,656,24:33
+#,35,897,49:49,M30 - 39,202,MARKHAM,497 / 0,Male,1:02:16,False,2tn5ntkf43nrmg37,VM,Veroon Mahadeo,04:58 ,657,24:34
+#,26,1230,49:50,M20 - 29,129,VAUGHAN,498 / 0,Male,56:39,False,qa36ryh7h6ekut2z,AJ,Ali Jan-Ahmadnejad,04:58 ,658,24:46
+#,28,1326,49:50,M20 - 29,130,TORONTO,499 / 0,Male,59:34,False,gsq9dfeu4kuq4n94,JP,Justin Penaranda,04:58 ,659,25:40
+#,42,525,49:53,M40 - 49,95,TORONTO,500 / 0,Male,53:07,False,dzugzaje5hb3qpvu,PM,Paul Monk,04:59 ,660,24:47
+#,29,826,49:54,M20 - 29,131,OAKVILLE,501 / 0,Male,56:11,False,2rvma2vqqayqrdhx,NG,Nathan Greene,04:59 ,661,24:55
+#,48,1281,49:58,F40 - 49,37,TORONTO,157 / 0,Female,56:00,False,xh36mkazjdc7q4wb,NL,Nicola Luksic,04:59 ,662,24:45
+#,27,842,49:58,F20 - 29,45,TORONTO,158 / 0,Female,56:35,False,cnmdc53bymraudas,CH,Chloe Holmes,04:59 ,663,24:55
+#,66,820,49:58,F60 - 69,3,TORONTO,159 / 0,Female,56:42,True,2d5c6f42q25ddkej,MG,Miyuki Goto,04:59 ,664,25:20
+#,64,806,49:58,F60 - 69,4,MISSISSAUGA,160 / 0,Female,56:38,False,z5snaa4hxr79vpjx,LF,Leanne Forbes,04:59 ,665,25:11
+#,24,1056,49:58,F20 - 29,46,TORONTO,161 / 0,Female,59:32,False,aks4ke3fsz44e35q,JY,Joyee Yang,04:59 ,666,25:01
+#,35,122,50:00,M30 - 39,203,TORONTO,502 / 0,Male,56:18,False,gg9njj93ec5ct9w3,PL,Patrick Launders,04:59 ,667,26:06
+#,33,1686,50:00,M30 - 39,204,TORONTO,503 / 0,Male,1:02:11,False,ppnzp72qdfnsj7jm,AL,Anson Li,04:59 ,668,25:14
+#,20,1301,50:01,F20 - 29,47,TORONTO,162 / 0,Female,1:02:11,False,93j2wmmggbzjwjbx,MM,Mira McLaren,05:00 ,669,25:10
+#,40,1297,50:01,M40 - 49,96,TORONTO,504 / 0,Male,59:21,False,mrsf94y7e3xa73vj,JM,James McEwen,05:00 ,670,25:50
+#,46,791,50:01,M40 - 49,97,ETOBICOKE,505 / 0,Male,56:16,False,2bmwu4349ydqs94n,OE,Omar Echevers,05:00 ,671,24:54
+#,35,1217,50:02,F30 - 39,53,AURORA,163 / 0,Female,59:46,False,wbdtqegupgm4ct9d,AH,Alyssa Heuninck,05:00 ,672,24:53
+#,39,1113,50:02,F30 - 39,54,TORONTO,164 / 0,Female,56:43,False,drhrsy3mvqsj2myn,KB,Kathleen Beaumont,05:00 ,673,25:22
+#,16,2158,50:03,M1 - 19,14,MISSISAGUA,506 / 0,Male,1:02:38,False,pcrcevnesfw5e7xp,JD,Juan Pablo Delgado,05:00 ,674,27:03
+#,40,604,50:03,M40 - 49,98,TORONTO,507 / 0,Male,53:47,False,k2rsp7eunyarhtqx,SS,Scott Southward,05:00 ,675,24:53
+#,40,776,50:05,M40 - 49,99,TORONTO,508 / 0,Male,1:02:25,False,qmue9ar2ndngw49d,AD,Alex Damiano,05:00 ,676,26:04
+#,45,985,50:06,F40 - 49,38,ORANGEVILLE,165 / 0,Female,56:10,False,r5rx46mbnejppfv9,AR,Amy Rounding,05:00 ,677,24:54
+#,58,1159,50:08,F50 - 59,10,TORONTO,166 / 0,Female,56:50,False,mws9vunsktedwwkt,JD,Jane Davies,05:00 ,678,25:06
+#,31,1293,50:08,M30 - 39,205,TORONTO,509 / 0,Male,59:43,False,unsh5pxag7xq4eex,BM,Benjamin McArthur,05:00 ,679,24:34
+#,48,709,50:09,F40 - 49,39,TORONTO,167 / 0,Female,53:31,False,utub36ee73p3awth,EA,Ellada Alieva,05:00 ,680,25:09
+#,31,365,50:09,M30 - 39,206,TORONTO,510 / 0,Male,56:23,False,7kvd7t7vnh4cyt6v,JC,Juan Chong,05:00 ,681,25:10
+#,32,1618,50:10,M30 - 39,207,TORONTO,511 / 0,Male,57:06,False,7rf2wrfc5sfdpbh4,MG,Mark Gottheil,05:00 ,682,26:00
+#,48,1034,50:11,M40 - 49,100,TORONTO,512 / 0,Male,57:04,False,d6dx3cyrwxm5mmff,PT,Paul Turnbull,05:01 ,683,25:44
+#,30,822,50:12,F30 - 39,55,VANCOUVER,168 / 0,Female,53:41,False,hmwh5w2skmze67ah,KG,Keara Graham,05:01 ,684,24:37
+#,24,883,50:12,M20 - 29,132,SCARBOROUGH,513 / 0,Male,56:39,False,cbycu7jrpqxc9cnp,RL,Ricky Limbu,05:01 ,685,24:44
+#,60,467,50:14,F60 - 69,5,VAUGHAN,169 / 0,Female,53:35,False,krtcmx6wbkdupj7g,JK,Joanne Kim,05:01 ,686,23:14
+#,32,1032,50:14,M30 - 39,208,YORK,514 / 0,Male,56:53,False,cqvgkjvudsb4b5r5,AT,Alexander Tran,05:01 ,687,25:04
+#,32,440,50:15,M30 - 39,209,TORONTO,515 / 0,Male,53:43,False,keub6epnbqqhcjss,HH,Harneel Heer,05:01 ,688,24:59
+#,45,744,50:15,M40 - 49,101,TORONTO,516 / 0,Male,56:50,False,fuw6uzmzbqt42mf4,JC,Jeffrey Campanelli,05:01 ,689,24:58
+#,30,1061,50:15,M30 - 39,210,TORONTO,517 / 0,Male,56:26,False,gpnfqs6y2g9y7ggn,PZ,Patrick Zink,05:01 ,690,24:53
+#,29,902,50:15,F20 - 29,48,TORONTO,170 / 0,Female,56:26,False,33azhe2mw54j3de4,SM,Sarah Martel,05:01 ,691,24:53
+#,23,2513,50:15,F20 - 29,49,SAINT-LAMBERT,171 / 0,Female,56:36,False,vwjdafymggmbcukj,SG,Sophia Geracimo,05:01 ,692,25:40
+#,34,1668,50:16,M30 - 39,211,TORONTO,518 / 0,Male,1:02:19,False,nb4hjv7nd93vkhbx,EK,Edbert Kristanto,05:01 ,693,26:22
+#,25,384,50:16,M20 - 29,133,KETTLEBY,519 / 0,Male,53:23,False,tkm5zfmdea2xnyhs,AC,Alberto Cuddemi,05:01 ,694,24:55
+#,52,1022,50:19,M50 - 59,40,TORONTO,520 / 0,Male,57:01,False,7f599yegt49hzvs7,MT,Mathieu Tardif,05:01 ,695,25:28
+#,30,828,50:20,F30 - 39,56,TORONTO,172 / 0,Female,56:54,False,hgabey5ee637nk9b,AG,Anna Gryn,05:01 ,696,26:06
+#,24,1204,50:20,F20 - 29,50,TORONTO,173 / 0,Female,59:29,False,wydr693xxyh6yhps,EG,Emily Gwin,05:01 ,697,25:34
+#,24,1038,50:21,M20 - 29,134,SCARBOROUGH,521 / 0,Male,56:55,False,gzjcqt97gmfsg2cp,VV,Vince Velasco,05:02 ,698,25:22
+#,21,1692,50:21,M20 - 29,135,VAUGHAN,522 / 0,Male,56:36,False,kkfbzq96m2n349f7,AL,Anthony Loschiavo,05:02 ,699,24:08
+#,28,884,50:21,M20 - 29,136,TORONTO,523 / 0,Male,1:12:44,False,vafe3rfhn4tfbbq9,DL,Dominic Limcumpao,05:02 ,700,25:49
+#,41,154,50:23,M40 - 49,102,TORONTO,524 / 0,Male,56:26,False,awdshb3ruvk7sdr3,MM,Marcos Matamoros,05:02 ,701,24:58
+#,25,1121,50:23,M20 - 29,137,TORONTO,525 / 0,Male,56:38,False,dawv5s9cwzdea4mr,NB,Nicholas Bosco,05:02 ,702,25:10
+#,32,1211,50:24,F30 - 39,57,TORONTO,174 / 0,Female,59:42,False,ptywvuew74s625nk,AH,Ashley Harikishun,05:02 ,703,25:49
+#,46,1292,50:25,F40 - 49,40,TORONTO,175 / 0,Female,57:04,False,aj5ht7ukg67vnzj5,AM,Ada Maxwell-Alleyne,05:02 ,704,25:30
+#,38,1154,50:25,F30 - 39,58,TORONTO,176 / 0,Female,59:43,False,53uurscenbdb5fs4,JC,Jamie Cuthbertson,05:02 ,705,25:16
+#,62,622,50:26,M60 - 69,13,MARKHAM,526 / 0,Male,53:47,False,wqqaaqefhvzwdjre,JT,Jeff Tran,05:02 ,706,25:22
+#,52,948,50:26,M50 - 59,41,NORTH YORK,527 / 0,Male,57:15,False,e63dtjbwkm5zzscn,CP,Clare Peddle,05:02 ,707,25:07
+#,47,1257,50:27,M40 - 49,103,MARKHAM,528 / 0,Male,1:00:10,False,za5x5s46ytemyqyy,CL,Calvin Lai,05:02 ,708,24:53
+#,29,1258,50:28,M20 - 29,138,TORONTO,529 / 0,Male,56:52,False,kch2ce4tccxq3jbz,CL,Caelan Large,05:02 ,709,25:47
+#,20,569,50:28,M20 - 29,139,TORONTO,530 / 0,Male,53:32,False,gdq2d2gcnxgz2t2r,JR,Jenson Raybould,05:02 ,710,23:44
+#,34,1287,50:30,M30 - 39,212,TORONTO,531 / 0,Male,59:36,False,ync9p26sec3xxm25,SM,Sachin Manucha,05:02 ,711,25:43
+#,19,809,50:34,F1 - 19,6,TORONTO,177 / 0,Female,56:50,False,dgmac2puhhqdmbxx,YF,Yui Furuhata,05:03 ,712,25:17
+#,30,1003,50:35,M30 - 39,213,TORONTO,532 / 0,Male,57:03,False,dhpk7gexrxcpxvux,HS,Henry So,05:03 ,713,25:25
+#,42,743,50:37,M40 - 49,104,TORONTO,533 / 0,Male,57:19,False,yaaujjxnweyggdc9,PC,Patrick Callan,05:03 ,714,25:32
+#,31,705,50:37,F30 - 39,59,TORONTO,178 / 0,Female,57:19,False,x9edwzdcpzumfznm,JA,Jamie Adjey,05:03 ,715,25:28
+#,32,1205,50:40,F30 - 39,60,TORONTO,179 / 0,Female,59:41,False,5fscmavq6yfgndfb,FH,Frena Hailekiros,05:03 ,716,25:29
+#,21,1997,50:40,M20 - 29,140,TORONTO,534 / 0,Male,56:44,False,xmbepemsvegvbzh9,KL,Khaleel Lalani,05:03 ,717,25:10
+#,99,2564,50:41,X1 - 99,4,,4,Unknown,59:54,False,92qzw4ea2d3fq7mq,UN,Unknown Name,05:04 ,718,25:15
+#,28,2538,50:41,M20 - 29,141,BRAMPTON,535 / 0,Male,1:00:15,False,cqy5byerk4v4vyan,DP,Danny Pham,05:04 ,719,25:29
+#,31,757,50:41,F30 - 39,61,TORONTO,180 / 0,Female,1:00:02,False,end36pwkmpp33vhv,GC,Grace Cha,05:04 ,720,25:45
+#,25,899,50:42,F20 - 29,51,WATERLOO,181 / 0,Female,57:08,False,fd3hmqr75qa2mffr,PM,Pooja Manglorkar,05:04 ,721,25:49
+#,24,1319,50:42,M20 - 29,142,MARKHAM,536 / 0,Male,1:00:19,False,bksw4f95fg9qwyae,AO,Alex Oancea,05:04 ,722,25:12
+#,17,919,50:46,F1 - 19,7,TORONTO,182 / 0,Female,1:03:24,False,gn7m3egshr4bek69,ZM,Zoe Mihelic,05:04 ,723,25:45
+#,38,2072,50:48,M30 - 39,214,TORONTO,537 / 0,Male,57:06,False,g7yqefh6xrxun49m,AS,Ajay Sandhu,05:04 ,724,26:16
+#,32,708,50:50,F30 - 39,62,TORONTO,183 / 0,Female,1:00:30,False,aeuwmfx4uskkdst4,MA,Mary Alexandrou,05:04 ,725,26:31
+#,28,965,50:51,M20 - 29,143,TORONTO,538 / 0,Male,57:11,False,mjxew2z7gtqzycqa,SR,Sahil Rana,05:05 ,726,25:42
+#,40,849,50:51,M40 - 49,105,TORONTO,539 / 0,Male,59:59,False,bdwhw4rzshhve9xv,JK,Jeff Kadoguchi,05:05 ,727,25:47
+#,22,646,50:52,M20 - 29,144,TORONTO,540 / 0,Male,54:35,False,xv3jpaqert3v9m4j,JW,Jack Wray,05:05 ,728,25:08
+#,42,321,50:52,F40 - 49,41,TORONTO,184 / 0,Female,54:13,False,59ru2a56wt4f6t7q,KB,Kathryn Batty,05:05 ,729,24:48
+#,30,459,50:55,M30 - 39,215,WHITBY,541 / 0,Male,54:00,False,cynbnnd7x759vz6n,BF,Bruce Ferguson,05:05 ,730,24:49
+#,55,1140,50:56,F50 - 59,11,TORONTO,185 / 0,Female,1:00:07,False,65tedr9rsrxduthy,KC,Karen Chien,05:05 ,731,25:51
+#,46,825,50:56,F40 - 49,42,TORONTO,186 / 0,Female,57:39,False,wmptmpbqzsdrqgt9,CG,Courtney Gray,05:05 ,732,25:31
+#,52,465,50:59,M50 - 59,42,TORONTO,542 / 0,Male,57:11,False,bgeay74yaxesgwzu,AK,Afshin Khiabani,05:05 ,733,25:54
+#,40,770,51:01,M40 - 49,106,TORONTO,543 / 0,Male,57:01,False,qb6n4q7ucjf5tqtk,MC,Mike Craven,05:06 ,734,25:23
+#,33,1185,51:01,F30 - 39,63,MISSISSAUGA,187 / 0,Female,57:21,False,ypuexf2z2vr27qu5,MG,Merjem Gacanin,05:06 ,735,25:58
+#,27,784,51:01,M20 - 29,145,OAKVILLE,544 / 0,Male,1:00:04,False,23b72nyj5wmrk6x4,JD,Jeremy Doyle,05:06 ,736,25:21
+#,29,1388,51:02,M20 - 29,146,TORONTO,545 / 0,Male,1:00:32,False,v9cyq79faqk2ug9f,RW,Raymond Wan,05:06 ,737,25:48
+#,46,1026,51:02,F40 - 49,43,NEWMARKET,188 / 0,Female,57:15,False,ayp2bgytymbh4zf7,MT,Melanie Thompson,05:06 ,738,25:25
+#,30,1366,51:04,F30 - 39,64,TORONTO,189 / 0,Female,57:14,False,cy67kxgrn45ne9xe,KS,Kerrie Stambler,05:06 ,739,25:55
+#,19,993,51:04,F1 - 19,8,THORNHILL,190 / 0,Female,57:29,False,mj64brnf3adfewt2,SS,Sadie Seaton,05:06 ,740,24:55
+#,49,1232,51:04,F40 - 49,44,UXBRIDGE,191 / 0,Female,1:00:07,False,ujmcz3s55p3s269s,CJ,Carlye Jensen,05:06 ,741,25:29
+#,40,859,51:05,F40 - 49,45,TORONTO,192 / 0,Female,57:25,False,dtmkqf6v3gqbrp9h,SK,Sandra Kodsi,05:06 ,742,26:28
+#,44,1261,51:06,M40 - 49,107,NEWMARKET,546 / 0,Male,57:47,False,vdysvwdgq35f96cx,AL,Andre Laville,05:06 ,743,25:52
+#,47,1289,51:07,M40 - 49,108,TORONTO,547 / 0,Male,58:00,False,v6qqtdewshcveduy,TM,Tom Masters,05:06 ,744,25:57
+#,33,542,51:08,M30 - 39,216,TORONTO,548 / 0,Male,54:38,False,as4qctmhmvprbzj7,FN,Francis Nguyen-Do,05:06 ,745,25:19
+#,24,958,51:09,F20 - 29,52,TORONTO,193 / 0,Female,57:31,False,x9yuytb7jxd6rr6e,EP,Emily Prpic,05:06 ,746,25:25
+#,29,1810,51:09,M20 - 29,147,TORONTO,549 / 0,Male,1:00:15,False,6apq5taqrsdk6w6p,TS,Tristan Socha,05:06 ,747,25:49
+#,37,1276,51:10,F30 - 39,65,NEWMARKET,194 / 0,Female,57:47,False,r6aa7n59mk6me5jw,ML,Michelle Lockie,05:06 ,748,25:54
+#,42,775,51:10,M40 - 49,109,TORONTO,550 / 0,Male,1:00:29,False,kn99pgwp36mj7mnh,AD,August Dabney,05:06 ,749,26:26
+#,39,804,51:13,F30 - 39,66,TORONTO,195 / 0,Female,57:50,False,m5nn39qp9gkdkn3u,SF,Sara Fleguel,05:07 ,750,25:18
+#,50,1229,51:14,F50 - 59,12,TORONTO,196 / 0,Female,57:49,False,tmyy5fewkvzyx9zk,LJ,Leigh Jacques,05:07 ,751,25:48
+#,39,1382,51:14,F30 - 39,67,BARRIE,197 / 0,Female,1:03:23,False,fznpeckcyp9wqjaj,ET,Emily Turner,05:07 ,752,26:31
+#,33,1689,51:15,M30 - 39,217,WHITCHURCH-STOUFFVILLE,551 / 0,Male,1:03:36,False,gwv4j392nahyyr6w,JL,Jason Liang,05:07 ,753,26:30
+#,24,1930,51:16,M20 - 29,148,TORONTO,552 / 0,Male,1:03:38,False,vbqk2ja3dgwemry5,NC,Nicolai Chirilciuc,05:07 ,754,26:19
+#,30,997,51:16,F30 - 39,68,TORONTO,198 / 0,Female,57:36,False,phy46jbvctsxk953,AS,Anastasiia Shokhireva,05:07 ,755,25:53
+#,29,862,51:18,M20 - 29,149,TORONTO,553 / 0,Male,58:03,False,tdnzf3f99bfqgphe,AK,Austin Kothig,05:07 ,756,25:14
+#,51,894,51:18,F50 - 59,13,MISSISSAUGA,199 / 0,Female,57:38,False,frku5rgs99wx7z3f,LM,Lan Xing Ma,05:07 ,757,25:49
+#,42,1919,51:18,M40 - 49,110,TORONTO,554 / 0,Male,1:07:05,False,7kegbubvraxp7g9z,MB,Matt Buechler,05:07 ,758,26:13
+#,56,846,51:18,M50 - 59,43,TORONTO,555 / 0,Male,57:53,False,z4wvzjw62mea3znv,FJ,Frank Jacques,05:07 ,759,25:42
+#,33,879,51:18,F30 - 39,69,TORONTO,200 / 0,Female,58:03,False,cp52gwkefkdea3fz,BL,Beverly Leung,05:07 ,760,25:19
+#,48,973,51:23,M40 - 49,111,TORONTO,556 / 0,Male,1:00:37,False,ztcs335hj2vhvpmt,KR,Kevin Risk,05:08 ,761,26:24
+#,43,1250,51:27,F40 - 49,46,TORONTO,201 / 0,Female,1:00:57,False,6emexeweee4gvytn,TK,Tara Knott,05:08 ,762,26:30
+#,38,2045,51:29,M30 - 39,218,TORONTO,557 / 0,Male,57:42,False,dptgvun764mv44cr,LP,Luis Perez Martin,05:08 ,763,26:32
+#,40,1279,51:31,M40 - 49,112,TORONTO,558 / 0,Male,1:01:28,False,r4wa3djs4jy7kuc5,FL,Fabio Lucarini,05:09 ,764,26:05
+#,15,1661,51:34,M1 - 19,15,EAST GWILLIMBURY,559 / 0,Male,1:03:36,False,sp7hssxvp2tpsr46,AK,Archer King,05:09 ,765,25:06
+#,30,1226,51:34,F30 - 39,70,TORONTO,202 / 0,Female,1:00:45,False,zdbt97yehyt4dzs4,AI,Amy Intrator,05:09 ,766,26:23
+#,55,1803,51:34,M50 - 59,44,MILTON,560 / 0,Male,1:03:42,False,9ucvf543z6b99dzp,GS,Guillermo Sierra,05:09 ,767,26:19
+#,36,1141,51:35,M30 - 39,219,NORTH YORK,561 / 0,Male,58:06,False,2mvfng5mhqzzmfs9,SC,Su Ho Choi,05:09 ,768,25:35
+#,35,1254,51:35,F30 - 39,71,TORONTO,203 / 0,Female,1:01:15,False,n4fh6ctbcts5jdzy,SK,Samantha Kukucka,05:09 ,769,26:31
+#,47,1804,51:36,M40 - 49,113,MISSISSAUGA,562 / 0,Male,1:03:49,False,a3p9vags7gzktagk,SS,Simerjit Singh,05:09 ,770,25:52
+#,43,1165,51:41,M40 - 49,114,TORONTO,563 / 0,Male,1:01:09,False,kzmvb3tx4zhymshy,RD,Raffi Derghazarian,05:10 ,771,26:29
+#,31,952,51:43,F30 - 39,72,ST.CATHARINES,204 / 0,Female,58:06,False,qgzpdkdrdrk2q5we,AP,Amber Piech,05:10 ,772,25:40
+#,38,893,51:43,M30 - 39,220,MARKHAM,564 / 0,Male,1:07:41,False,g7rthf4wgatam26z,NL,Norman Luo,05:10 ,773,26:30
+#,33,968,51:44,F30 - 39,73,TORONTO,205 / 0,Female,58:03,False,d566mebdwqb9s2yb,CR,Colleen Redmond,05:10 ,774,26:03
+#,56,933,51:44,M50 - 59,45,MILTON,565 / 0,Male,58:05,False,9edxeudva3cbzubk,JN,JJ Neely,05:10 ,775,25:49
+#,46,715,51:49,F40 - 49,47,TORONTO,206 / 0,Female,58:35,False,b9ejsx96uhwm3ymj,JA,Jennifer Arp,05:10 ,776,25:59
+#,41,363,51:49,M40 - 49,115,TORONTO,566 / 0,Male,54:59,False,s755pjs74s9webvq,WC,Wilfrid Chiew,05:10 ,777,26:09
+#,43,1050,51:50,M40 - 49,116,TORONTO,567 / 0,Male,57:58,False,dkbp7e9965gvw4sk,RW,Ryan Whitham,05:10 ,778,24:33
+#,33,1131,51:50,F30 - 39,74,CAISTOR CENTRE,207 / 0,Female,1:01:08,False,v9mnwxdamgk7w7kv,LB,Laura Bushey,05:10 ,779,26:50
+#,33,1393,51:50,F30 - 39,75,COURTICE,208 / 0,Female,1:01:01,False,kdt3hv4ygcufvpqx,EW,Emma Westerman,05:10 ,780,26:36
+#,28,782,51:51,M20 - 29,150,WOODBRIDGE,568 / 0,Male,1:01:37,False,5sdyuaywtqh4gjm3,DD,Daniel Di Palma,05:11 ,781,26:29
+#,36,263,51:51,M30 - 39,221,COURTICE,569 / 0,Male,1:01:01,False,gsxqwx9c256vpsff,JW,John Westerman,05:11 ,782,26:42
+#,47,833,51:52,M40 - 49,117,TORONTO,570 / 0,Male,58:39,False,5c6pphk9gqushaax,CH,Cyrus Handy,05:11 ,783,25:57
+#,33,1041,51:52,F30 - 39,76,TORONTO,209 / 0,Female,1:01:10,False,mammtwnw6mbfy5v2,KW,Kerry Waddell,05:11 ,784,25:36
+#,37,918,51:54,M30 - 39,222,TORONTO,571 / 0,Male,55:17,False,qhgfayn7d4ffssbm,PM,Paul Migicovsky,05:11 ,785,25:24
+#,54,1192,51:54,M50 - 59,46,TORONTO,572 / 0,Male,1:01:26,False,esn2c6gqw94b5pjc,SG,Stephen Girardin,05:11 ,786,26:30
+#,35,1307,51:55,M30 - 39,223,KINGSTON,573 / 0,Male,1:00:55,False,bt7u4skr2r532dfp,CM,Chris Miranda,05:11 ,787,25:31
+#,29,904,51:55,F20 - 29,53,TORONTO,210 / 0,Female,58:24,False,c6zxx3jgj4yprw4n,SM,Sophie Mason,05:11 ,788,25:38
+#,29,991,51:56,F20 - 29,54,RICHMOND HILL,211 / 0,Female,1:01:42,False,24wqryuweruk66ke,MS,Monica Sampogna,05:11 ,789,26:27
+#,26,886,51:56,F20 - 29,55,TORONTO,212 / 0,Female,58:38,False,m4wutbgby2hvcn2e,SL,Samantha Ling,05:11 ,790,26:21
+#,29,946,51:56,M20 - 29,151,RICHMOND HILL,574 / 0,Male,1:01:42,False,552dkq9zynkhhsdc,MP,Matthew Pasquali,05:11 ,791,26:26
+#,52,1042,51:57,M50 - 59,47,TORONTO,575 / 0,Male,1:01:04,False,s9m3enqbmtbpw93q,PW,Patrick Walsh,05:11 ,792,25:38
+#,34,988,52:04,F30 - 39,77,TORONTO,213 / 0,Female,58:37,False,9cmvjmf7ujd3m7fd,AS,Anya Saffery,05:12 ,793,25:34
+#,36,703,52:05,M30 - 39,224,GUELPH,576 / 0,Male,58:16,False,m47cwptqjk57csmx,JA,Jad Abou Assaly,05:12 ,794,25:23
+#,19,1653,52:06,M1 - 19,16,TORONTO,577 / 0,Male,1:04:17,False,3wq9jnze7rssutan,PK,Pasha Kashi,05:12 ,795,26:40
+#,43,1145,52:06,M40 - 49,118,TORONTO,578 / 0,Male,58:51,False,nb3jram2qje494k9,MC,Mike Collinge,05:12 ,796,26:01
+#,34,1295,52:09,F30 - 39,78,TORONTO,214 / 0,Female,1:01:20,False,b5673yj6cdkqqe7b,TM,Tearney McDermott,05:12 ,797,26:31
+#,46,1135,52:14,F40 - 49,48,TORONTO ONTARIO,215 / 0,Female,1:01:38,False,tu5eg9we9xszpnuz,CC,Christina Carreau,05:13 ,798,
+#,40,1181,52:14,F40 - 49,49,TORONTO,216 / 0,Female,59:01,False,p5c4jzc3z5z7tbdw,AF,Alysha Friedman,05:13 ,799,26:16
+#,52,1001,52:14,M50 - 59,48,BOWMANVILLE,579 / 0,Male,58:42,False,nm4hv6b4yghwyqzn,GS,Geoff Smith,05:13 ,800,25:40
+#,53,1234,52:15,M50 - 59,49,TORONTO,580 / 0,Male,1:01:28,False,r62neuajqc43w3m3,TJ,Thomas John,05:13 ,801,26:11
+#,32,990,52:17,M30 - 39,225,TORONTO,581 / 0,Male,58:43,False,32rkkv56f6qdeuhs,ES,Erfan Samei,05:13 ,802,26:06
+#,29,950,52:18,F20 - 29,56,TORONTO,217 / 0,Female,58:34,False,d6net4v63a3qyy9m,AP,Alexandra Petersen,05:13 ,803,27:01
+#,39,2645,52:18,M30 - 39,226,TORONTO,582 / 0,Male,59:07,False,5emzg6vd7uhfhevb,DL,David Lau,05:13 ,804,27:17
+#,27,1219,52:19,M20 - 29,152,TORONTO,583 / 0,Male,59:08,False,jg96pdy64yht7hbh,BH,Benjamin Holman,05:13 ,805,27:18
+#,29,914,52:20,M20 - 29,153,TORONTO,584 / 0,Male,58:47,False,66u742v7y7jjhv64,BM,Bryan Menkis,05:13 ,806,26:17
+#,54,1355,52:20,F50 - 59,14,TORONTO,218 / 0,Female,59:04,False,prvbnk45tfeeeyzz,KS,Kim Schemeit,05:13 ,807,25:48
+#,35,711,52:20,M30 - 39,227,TORONTO,585 / 0,Male,59:09,False,tz73w4vwjg5rds2r,AA,Anshu Anand,05:13 ,808,25:46
+#,45,1356,52:20,M40 - 49,119,TORONTO,586 / 0,Male,1:01:31,False,jjjda9kwfjcbqhjw,DS,David Scotland,05:13 ,809,27:47
+#,35,829,52:21,M30 - 39,228,TORONTO,587 / 0,Male,58:56,False,4n9gxb3sqj3wpw77,MG,Maksym Gryn,05:14 ,810,26:05
+#,29,1055,52:21,F20 - 29,57,TORONTO,219 / 0,Female,1:01:27,False,7armupxyhrb5aztr,BX,Brenda Xue,05:14 ,811,25:58
+#,38,606,52:22,F30 - 39,79,BROOKLIN,220 / 0,Female,55:52,False,ytqnufd3kqvqxfrh,KS,Kate Stableforth,05:14 ,812,27:06
+#,28,710,52:23,M20 - 29,154,TORONTO,588 / 0,Male,1:04:56,False,q6mpfgqd42pjtx3w,KA,Kevin Alocilja,05:14 ,813,28:16
+#,48,1349,52:23,F40 - 49,50,MILTON,221 / 0,Female,1:01:53,False,7dc3t5tyfnzu4p9t,LS,Lu Sabayle,05:14 ,814,26:59
+#,29,1256,52:23,F20 - 29,58,TORONTO,222 / 0,Female,1:01:48,False,723tsjgp4cbu7z9r,PL,Pamina Laessing,05:14 ,815,27:06
+#,37,2107,52:24,M30 - 39,229,EAST YORK,589 / 0,Male,1:07:32,False,26kxv74e2rnkaafp,MW,Matthew Wong,05:14 ,816,27:21
+#,63,920,52:25,M60 - 69,14,TORONTO,590 / 0,Male,1:01:51,False,pdqcjrsa5zurgumz,BM,Brian Miller,05:14 ,817,27:10
+#,30,722,52:26,F30 - 39,80,TORONTO,223 / 0,Female,55:38,False,qkbwsmvs6pvnf63j,SB,Sarah Bartnicka,05:14 ,818,25:57
+#,33,358,52:26,F30 - 39,81,LONDON,224 / 0,Female,55:38,False,5ssgsjpzqv46af74,AC,Alex Charlebois,05:14 ,819,25:59
+#,29,1329,52:26,M20 - 29,155,ETOBICOKE,591 / 0,Male,1:01:32,False,gax2mfc3nydc6jhw,TP,Timour Petrov,05:14 ,820,25:34
+#,31,1549,52:29,M30 - 39,230,TORONTO,592 / 0,Male,1:04:35,False,mjtyth3wkfktgr2r,JC,Jelani Campbell,05:14 ,821,26:03
+#,31,1208,52:29,M30 - 39,231,TORONTO,593 / 0,Male,1:02:03,False,tyfxu7x7ksxtjk9p,GH,George Hanna,05:14 ,822,26:53
+#,33,774,52:30,F30 - 39,82,TORONTO,225 / 0,Female,58:37,False,2remmuc7ruqva4ke,KC,Kailee Cusimano,05:14 ,823,25:48
+#,52,2512,52:33,F50 - 59,15,TORONTO,226 / 0,Female,58:44,False,cu2ujkh6xn6agb9r,RD,Raj Dosanjh,05:15 ,824,25:50
+#,47,1142,52:33,F40 - 49,51,TORONTO,227 / 0,Female,59:23,False,juz3496xu3j4wwpw,AC,Angela Chong,05:15 ,825,26:07
+#,43,976,52:36,M40 - 49,120,NEWMARKET,594 / 0,Male,59:21,False,a9fmf4jemnyrbcpc,SR,Sean Rodgers,05:15 ,826,26:14
+#,41,821,52:36,F40 - 49,52,TORONTO,228 / 0,Female,56:40,False,a3hebrgssa5hmmzz,TG,Taylor Graham,05:15 ,827,26:34
+#,26,925,52:36,F20 - 29,59,TORONTO,229 / 0,Female,1:02:03,False,9kpb3qab7zkd4fka,RM,Rachel Morgan,05:15 ,828,27:31
+#,52,783,52:36,M50 - 59,50,TORONTO,595 / 0,Male,58:41,False,hk55js4pcrhmswjq,AD,Andrew Dicks,05:15 ,829,25:51
+#,41,1176,52:37,F40 - 49,53,TORONTO,230 / 0,Female,1:02:21,False,2mx9znn4sz9wr5ke,GF,Gillian Flanagan,05:15 ,830,26:29
+#,49,1331,52:37,F40 - 49,54,TORONTO,231 / 0,Female,59:26,False,czg4qmhkyt3pwfgh,AP,Adrienne Phillips,05:15 ,831,26:34
+#,33,787,52:38,F30 - 39,83,TORONTO,232 / 0,Female,59:31,False,hjatc3cbds2v9rbe,AD,Anna Dumke,05:15 ,832,26:59
+#,45,794,52:39,F40 - 49,55,TORONTO,233 / 0,Female,59:20,False,bbagypwq6mpvcem9,HE,Holly Elliott,05:15 ,833,26:01
+#,31,1385,52:39,F30 - 39,84,TORONTO,234 / 0,Female,59:31,False,f24a6q7fqnbwfase,TV,Tina Vanderlinden,05:15 ,834,26:59
+#,33,1173,52:40,F30 - 39,85,TORONTO,235 / 0,Female,59:33,False,6ggw9cr5kd2qzc56,RE,Rachel Elliott,05:15 ,835,27:00
+#,40,1122,52:43,M40 - 49,121,TORONTO,596 / 0,Male,1:05:03,False,zwuzy4m39sqff7tj,PB,Paul Boshyk,05:16 ,836,26:09
+#,33,1342,52:43,F30 - 39,86,TORONTO,236 / 0,Female,1:02:10,False,qqap57r7ypqcr5u3,CR,Chelsea Reyes-Morgan,05:16 ,837,27:30
+#,43,601,52:47,F40 - 49,56,TORONTO,237 / 0,Female,56:16,False,t29hnrauhdytcmcv,LS,Lauren Simmons,05:16 ,838,27:15
+#,65,936,52:50,M60 - 69,15,TORONTO,597 / 0,Male,59:34,False,yjfpaq5zf62edf5d,MO,Matt O’Gorman,05:16 ,839,26:39
+#,36,1136,52:51,F30 - 39,87,YORK,238 / 0,Female,1:02:18,False,paayj2vrs6srnd5a,CC,Carly Casarrubias,05:17 ,840,26:43
+#,31,2514,52:54,M30 - 39,232,TORONTO,598 / 0,Male,1:01:57,False,wy5gr4ahbakc7pha,PG,Patrick Gil,05:17 ,841,26:05
+#,32,1377,52:55,F30 - 39,88,TORONTO,239 / 0,Female,1:02:13,False,mzc27fqucafmh3qv,JT,Jac Toll,05:17 ,842,26:41
+#,47,1623,52:57,F40 - 49,57,TORONTO,240 / 0,Female,59:18,False,2hwrhaxtgaqeux7u,AG,Amy Greenshields,05:17 ,843,26:12
+#,27,1362,52:59,M20 - 29,156,MARKHAM,599 / 0,Male,1:02:16,False,7eabpzrdbb6j4y7u,SS,Scott Sikich,05:17 ,844,25:48
+#,30,778,52:59,M30 - 39,233,PICKERING,600 / 0,Male,1:02:14,False,sf62fnpxmemm2kxw,JD,Jared Davis,05:17 ,845,26:46
+#,47,642,53:00,M40 - 49,122,TORONTO,601 / 0,Male,59:09,False,3r77wfcsfvxe9rv4,BW,Brent Wolfram,05:17 ,846,25:32
+#,60,1402,53:02,M60 - 69,16,TORONTO,602 / 0,Male,1:02:35,False,3qhrvk4umpv2yhzt,HW,Hans Wontorra,05:18 ,847,27:31
+#,42,1577,53:02,F40 - 49,58,TORONTO,241 / 0,Female,1:05:06,False,2jjspysscnmqgw6x,KC,Krystyna Cowan,05:18 ,848,27:03
+#,19,1702,53:03,F1 - 19,9,MAPLE,242 / 0,Female,1:02:35,False,tgtu3dnfa4mba9zx,SM,Sahar Malik,05:18 ,849,28:28
+#,37,765,53:03,F30 - 39,89,TORONTO,243 / 0,Female,1:05:19,False,mmvxhgyxwe2rh7ge,MC,Megan Cheung,05:18 ,850,27:10
+#,29,1397,53:06,F20 - 29,60,HAMILTON,244 / 0,Female,1:02:28,False,596dtjrkq5xyjpep,EW,Eden Wiersma,05:18 ,851,26:52
+#,46,1247,53:07,F40 - 49,59,TORONTO,245 / 0,Female,59:48,False,4cxcfthqt5u2zykh,KK,Katy Klosowski,05:18 ,852,25:54
+#,41,1150,53:07,M40 - 49,123,TORONTO,603 / 0,Male,1:02:39,False,e794kgj4fpewfb7n,AC,Adrien Couture,05:18 ,853,27:20
+#,33,1125,53:09,M30 - 39,234,HALTON HILLS,604 / 0,Male,1:02:16,False,rgh3kgzb6ase6jyp,PB,Pecson Brandon,05:18 ,854,26:54
+#,25,975,53:09,M20 - 29,157,TORONTO,605 / 0,Male,59:14,False,gn7tctqmvd97x47r,RR,Riley Rodas,05:18 ,855,26:29
+#,47,896,53:09,F40 - 49,60,TORONTO,246 / 0,Female,59:18,False,gdrbssxhr64w4g4w,MM,Mariana Macintosh,05:18 ,856,25:50
+#,20,1224,53:10,F20 - 29,61,TORONTO,247 / 0,Female,1:02:12,False,ve459xxdtqsafuew,CI,Chinatsu Iijima,05:18 ,857,26:01
+#,13,1006,53:11,M1 - 19,17,TORONTO,606 / 0,Male,59:42,False,6f6smm4znjsh9y6n,RS,Ronan Spearn,05:19 ,858,25:49
+#,10,1007,53:11,F1 - 19,10,TORONTO,248 / 0,Female,59:42,False,d5fd7f2wppg2q9ax,ES,Elizabeth Spearn,05:19 ,859,25:46
+#,17,1730,53:13,F1 - 19,11,OSHAWA,249 / 0,Female,1:05:21,False,5akrrqmpm2ar5x92,EM,Emily Munro,05:19 ,860,26:30
+#,35,494,53:15,F30 - 39,90,EAST GWILLIMBURY,250 / 0,Female,59:22,False,r63q3m4cvrwr2hhq,ML,Megan Lewicki,05:19 ,861,27:00
+#,42,220,53:18,M40 - 49,124,TORONTO,607 / 0,Male,1:02:33,False,3gw7kaq76pv52bde,ZG,Zachary Gallinger,05:19 ,862,27:22
+#,32,1363,53:19,M30 - 39,235,TORONTO,608 / 0,Male,1:03:11,False,7dkhjf2u4ffbbf2m,NS,Nathan Slater,05:19 ,863,26:57
+#,45,1589,53:20,M40 - 49,125,TORONTO,609 / 0,Male,59:38,False,cqf99sspbud6expa,CD,Carlos Andres Delgado Zambrano,05:19 ,864,26:46
+#,28,2015,53:20,F20 - 29,62,TORONTO,251 / 0,Female,1:05:48,False,xwkumbr5mrcj27k9,CM,Claudia Martin de la Cruz,05:19 ,865,27:00
+#,21,1849,53:23,M20 - 29,158,TORONTO,610 / 0,Male,1:05:35,False,239h9y3h66ju4q3n,JW,Josh Wright,05:20 ,866,27:03
+#,34,1535,53:23,F30 - 39,91,TORONTO,252 / 0,Female,1:02:52,False,yqptbypgryvqz93j,SB,Sara Boback,05:20 ,867,26:33
+#,32,1306,53:24,M30 - 39,236,NORTH YORK,611 / 0,Male,1:05:48,False,zudu2x9yyq5eq55v,PM,Pedro Miranda,05:20 ,868,26:50
+#,38,835,53:24,F30 - 39,92,YORK,253 / 0,Female,56:37,False,fyn92ghxg9vnykm9,SH,Stacey Heffernan,05:20 ,869,28:00
+#,47,1582,53:24,M40 - 49,126,TORONTO,612 / 0,Male,1:02:56,False,e67599ykkgkbxh3m,RC,Raffy Cuyugan,05:20 ,870,27:19
+#,32,1399,53:27,M30 - 39,237,MARKHAM,613 / 0,Male,1:02:59,False,5c7mdhc7b3tw3vmh,EW,Eliud Wong,05:20 ,871,26:55
+#,22,1900,53:28,M20 - 29,159,TORONTO,614 / 0,Male,56:45,False,dxtueeshuzfhgftx,EA,Emad Ahmad Khan,05:20 ,872,28:13
+#,57,1808,53:28,F50 - 59,16,TORONTO,254 / 0,Female,1:02:32,False,gqtycedecx9r99uk,JS,Janet Smylie,05:20 ,873,27:10
+#,39,1334,53:30,M30 - 39,238,TORONTO,615 / 0,Male,1:00:14,False,7tjh32s7b9prnkpy,KP,Kenny Power,05:20 ,874,27:00
+#,28,1282,53:30,F20 - 29,63,TORONTO,255 / 0,Female,1:03:01,False,3cuj3xpmdzv3jxm9,JL,Jessica Lunardo,05:20 ,875,27:26
+#,45,1514,53:31,M40 - 49,127,MISSISSAUGA,616 / 0,Male,1:06:18,False,bavjanhzzaz52vqk,PB,Prabjot Bal,05:21 ,876,27:36
+#,49,1708,53:32,M40 - 49,128,TORONTO,617 / 0,Male,1:05:56,False,6mdjdtsdjgq4pskb,SM,Shawn McAlear,05:21 ,877,28:05
+#,25,1861,53:33,M20 - 29,160,TORONTO,618 / 0,Male,1:03:05,False,yjkmcxrjjkzrmhct,JZ,Julien Zhu,05:21 ,878,27:25
+#,24,700,53:34,M20 - 29,161,TORONTO,619 / 0,Male,1:03:05,False,s5jfruuut9xva9hk,AA,Ahmed Abdelmoneim,05:21 ,879,27:27
+#,28,1321,53:37,F20 - 29,64,TORONTO,256 / 0,Female,1:00:04,False,dsjycaf4hychp6mn,HP,Haley Pabla,05:21 ,880,26:58
+#,25,123,53:38,F20 - 29,65,MISSISSAUGA,257 / 0,Female,1:02:53,False,xkc3sdy9ms7sc929,AL,Allissa Law,05:21 ,881,27:27
+#,49,1037,53:38,M40 - 49,129,TORONTO,620 / 0,Male,1:00:24,False,y3bpszg4pcc7zq6q,GV,Greg Vaysman,05:21 ,882,26:23
+#,41,1117,53:39,M40 - 49,130,TORONTO,621 / 0,Male,1:02:46,False,c4525jk29dmp9yaq,AB,Aazam Bhimji,05:21 ,883,26:55
+#,54,734,53:40,M50 - 59,51,TORONTO,622 / 0,Male,1:03:24,False,cketg3qgvcfq2nek,MB,Michael Brown,05:21 ,884,26:20
+#,23,1133,53:42,M20 - 29,162,RICHMOND HILL,623 / 0,Male,1:02:51,False,mprvha4mrevvew3v,AC,Anton Canicosa,05:22 ,885,26:08
+#,26,2184,53:42,M20 - 29,163,EAST YORK,624 / 0,Male,1:03:30,False,kc74nskjnd4ea3ka,AH,Aaron Gabriel Hernandez,05:22 ,886,27:35
+#,27,1608,53:42,F20 - 29,66,VAUGHAN,258 / 0,Female,1:05:59,False,guukzrfdphx6je2c,VG,Victoria Gobbo,05:22 ,887,28:40
+#,44,2022,53:43,M40 - 49,131,TORONTO,625 / 0,Male,1:06:02,False,m2jyyfsm7arndpap,IM,Ian McLaren,05:22 ,888,26:51
+#,29,1341,53:45,F20 - 29,67,TORONTO,259 / 0,Female,1:03:31,False,ucwcxmtvan5uwwku,MR,Miriam Reiken,05:22 ,889,28:16
+#,30,317,53:45,M30 - 39,239,TORONTO,626 / 0,Male,1:03:32,False,njz62quzxr54fsnj,BB,Benjamin Badiuk,05:22 ,890,28:16
+#,32,1935,53:45,M30 - 39,240,TORONTO,627 / 0,Male,1:06:24,False,k5bvmvwzb4frw7xs,JD,Jacob Danto-Clancy,05:22 ,891,28:31
+#,21,856,53:46,F20 - 29,68,TORONTO,260 / 0,Female,59:54,False,tnhwwvck393bv4bq,MK,Marie Kinderman,05:22 ,892,27:11
+#,31,1111,53:48,F30 - 39,93,TORONTO,261 / 0,Female,1:06:11,False,caxmwwrtdwuag7sx,SA,Sophia Attwells,05:22 ,893,27:16
+#,32,831,53:49,M30 - 39,241,TORONTO,628 / 0,Male,1:03:08,False,4ayqjy3sg9acfmma,DG,Daniel Gutkin,05:22 ,894,27:00
+#,61,1573,53:49,M60 - 69,17,BURLINGTON,629 / 0,Male,1:05:57,False,gh3nsws2zaygvgmm,JC,Joseph Cosentino,05:22 ,895,27:43
+#,41,1396,53:50,M40 - 49,132,WHITCHURCH-STOUFFVILLE,630 / 0,Male,1:03:03,False,zybcz964nckmxr7j,JW,Jeff Whyte,05:22 ,896,27:05
+#,28,1058,53:50,M20 - 29,164,TORONTO,631 / 0,Male,1:00:30,False,c34gd7fjxyfzr6p2,CY,Chung Wai Yeung,05:22 ,897,26:02
+#,30,1398,53:50,M30 - 39,242,TORONTO,632 / 0,Male,1:03:43,False,k5p3q43vsfymq6zd,BW,Ben Winfield,05:22 ,898,27:08
+#,29,1717,53:50,M20 - 29,165,WATERLOO,633 / 0,Male,1:05:58,False,cnjnyqrkq937q6pe,DM,Duncan McRae,05:22 ,899,27:37
+#,49,1172,53:53,F40 - 49,61,TORONTO,262 / 0,Female,1:03:09,False,k2g62mqjmnght5rb,TE,Tammy Elliott,05:23 ,900,28:01
+#,31,1188,53:54,F30 - 39,94,TORONTO,263 / 0,Female,1:06:09,False,wwsxd7arvmt62cux,RG,Rae Gallimore,05:23 ,901,27:13
+#,47,1693,53:59,M40 - 49,133,MISSISSAUGA,634 / 0,Male,1:03:33,False,fwd7c6xpzhm3pze2,EL,Emanuel Lucez,05:23 ,902,27:46
+#,50,1313,54:00,F50 - 59,17,TORONTO,264 / 0,Female,57:06,False,b9jqsaa4eeq9w5vs,MM,Marivic Muyco,05:23 ,903,27:02
+#,33,851,54:00,M30 - 39,243,RICHMOND HILL,635 / 0,Male,1:00:25,False,9qx5ycvwpmgjybvb,NK,Neal Kaw,05:23 ,904,25:12
+#,34,1384,54:01,M30 - 39,244,NEW YORK,636 / 0,Male,1:09:51,False,xtqp673tcayfrwah,JV,John Vaccaro,05:24 ,905,28:16
+#,31,1713,54:01,M30 - 39,245,GUELPH,637 / 0,Male,1:06:09,False,2re7cynzpgcq2rq2,MM,Michael McKenzie,05:24 ,906,27:36
+#,64,1186,54:02,M60 - 69,18,TORONTO,638 / 0,Male,1:03:36,False,yewdsyfgh7u7t4wr,BG,Brian Gahan,05:24 ,907,27:20
+#,26,1380,54:03,F20 - 29,69,TORONTO,265 / 0,Female,1:06:08,False,zparahp4eytpk77g,AT,AnaÏS Trembling,05:24 ,908,27:53
+#,49,1177,54:04,F40 - 49,62,TORONTO,266 / 0,Female,1:04:03,False,akfq6gsqr9v7wrmh,CF,Celina Florendo,05:24 ,909,27:34
+#,32,1352,54:04,M30 - 39,246,EAST GWILLIMBURY,639 / 0,Male,1:09:33,False,hu2x6jpmcxeev23c,JS,Jonathan Sandoval,05:24 ,910,28:32
+#,29,11,54:06,M20 - 29,166,STOUFFVILLE,640 / 0,Male,1:03:35,False,r34uaeqpxrpu7n36,MA,Marco Accettone,05:24 ,911,27:56
+#,50,1357,54:07,M50 - 59,52,TORONTO,641 / 0,Male,1:03:26,False,atyqcy63676nbcxu,MS,Matthew Seegmiller,05:24 ,912,27:10
+#,43,907,54:07,M40 - 49,134,TORONTO,642 / 0,Male,1:00:09,False,qgzwxrmnnhz5adxa,JM,Jeff McInenly,05:24 ,913,27:20
+#,31,2060,54:08,M30 - 39,247,TORONTO,643 / 0,Male,1:06:16,False,hzq5navrajxg7zau,JR,Jeffrey Robson,05:24 ,914,27:37
+#,37,1207,54:11,M30 - 39,248,TORONTO,644 / 0,Male,58:02,False,n5u6bjfj7zsws5y2,JH,Jonathan Hammill,05:25 ,915,27:26
+#,31,1340,54:11,F30 - 39,95,TORONTO,267 / 0,Female,1:06:45,False,znau4ybh4nftm32x,HR,Hailey Reid,05:25 ,916,28:30
+#,75,861,54:11,M70 - 79,2,TORONTO,645 / 0,Male,57:27,True,5mjmmandf9ra44eb,MK,Mitchell Kosny,05:25 ,917,26:43
+#,34,982,54:12,F30 - 39,96,TORONTO,268 / 0,Female,1:03:35,False,sjts653b6ejwfeps,CR,Caroline Ross,05:25 ,918,27:35
+#,39,1533,54:12,F30 - 39,97,TORONTO,269 / 0,Female,1:01:09,False,ug4hfz7xha6z5uya,CB,Clementine Blanchard,05:25 ,919,27:42
+#,37,827,54:13,F30 - 39,98,TORONTO,270 / 0,Female,57:41,False,pg4sn6eaw2zmuvfx,LG,Lisa Gregory,05:25 ,920,26:31
+#,39,1049,54:13,M30 - 39,249,TORONTO,646 / 0,Male,1:00:31,False,rct4cz43fbzn2wkj,SW,Sean White,05:25 ,921,26:35
+#,60,1249,54:13,M60 - 69,19,TORONTO,647 / 0,Male,1:03:15,False,upcgbmt72zmbjemy,BK,Boris Kluck,05:25 ,922,27:07
+#,33,758,54:14,F30 - 39,99,TORONTO,271 / 0,Female,1:03:34,False,49m6k7uq2njv6r5f,SC,Sarah Cha,05:25 ,923,27:14
+#,26,1575,54:14,F20 - 29,70,HAMPTON,272 / 0,Female,1:06:38,False,gayem7uff5mwx32w,CC,Cait Costello,05:25 ,924,28:41
+#,36,1225,54:15,M30 - 39,250,TORONTO,648 / 0,Male,1:03:21,False,c57g7w2chc2s76zc,NI,Nigel Inciong,05:25 ,925,27:12
+#,35,1376,54:15,M30 - 39,251,SCARBOROUGH,649 / 0,Male,1:03:28,False,hzbrdugrnakqmp6f,ET,Evan Thompson,05:25 ,926,27:06
+#,48,1296,54:16,M40 - 49,135,ETOBICOKE,650 / 0,Male,1:04:11,False,zprcffn3gb2qqw26,EM,Eric McDonald,05:25 ,927,27:41
+#,51,1198,54:17,M50 - 59,53,TORONTO,651 / 0,Male,1:03:19,False,u6byabnb947xxdfy,AG,Andrew Gregory,05:25 ,928,27:02
+#,41,1787,54:18,M40 - 49,136,TORONTO,652 / 0,Male,1:06:36,False,sme39gpt7ve9drxs,IS,Ivan Salecina,05:25 ,929,28:28
+#,35,1404,54:19,F30 - 39,100,TORONTO,273 / 0,Female,1:03:39,False,mkyjv6pe7wbu4ymv,JW,Jade Wu,05:25 ,930,27:07
+#,44,1323,54:19,M40 - 49,137,TORONTO,653 / 0,Male,1:06:56,False,rkarn5nyf42b2phv,JP,Jack Panozzo,05:25 ,931,30:33
+#,28,1325,54:19,M20 - 29,167,TORONTO,654 / 0,Male,1:03:53,False,7zxf44gqbkcnr4mr,JP,Jonathan Pearce,05:25 ,932,27:32
+#,38,416,54:20,F30 - 39,101,TORONTO,274 / 0,Female,57:51,False,aubs29v72q75xs92,MF,Maria Flamengo,05:25 ,933,27:15
+#,31,1587,54:20,F30 - 39,102,TORONTO,275 / 0,Female,1:06:27,False,r9czm7c7awkdjbtk,SD,Stephanie De Sousa,05:25 ,934,27:58
+#,24,1520,54:21,F20 - 29,71,TORONTO,276 / 0,Female,1:04:11,False,a6h3madwz6f5695s,AB,Alyssa Bartholomew,05:26 ,935,28:13
+#,28,1339,54:22,F20 - 29,72,RICHMOND HILL,277 / 0,Female,1:03:51,False,mqjmc53xyjayv9dx,RR,Rachel Reich,05:26 ,936,27:05
+#,56,1283,54:22,M50 - 59,54,TORONTO,655 / 0,Male,1:03:55,False,hjxjrma39q9sr57h,AL,Angelo Lunardo,05:26 ,937,27:35
+#,32,1161,54:23,F30 - 39,103,TORONTO,278 / 0,Female,1:06:44,False,yewtvun3r2ukmpdx,FB,Fiona Baker,05:26 ,938,27:42
+#,39,1923,54:24,M30 - 39,252,TORONTO,656 / 0,Male,1:06:38,False,t2pweta42re9je5c,CC,Corey Caplan,05:26 ,939,27:10
+#,30,1610,54:25,M30 - 39,253,TORONTO,657 / 0,Male,1:03:48,False,zqmg469z2vew7usv,LG,Lev Goldberg,05:26 ,940,27:12
+#,33,1169,54:26,F30 - 39,104,TORONTO,279 / 0,Female,1:03:30,False,z373veunk7xaqrax,LD,Laura Donatella,05:26 ,941,26:54
+#,46,1526,54:26,F40 - 49,63,SCARBOROUGH,280 / 0,Female,1:03:50,False,bpwstr4br7sjy67m,KB,Karin Bergeron,05:26 ,942,27:36
+#,33,516,54:27,F30 - 39,105,TORONTO,281 / 0,Female,1:03:51,False,fywkmzjkgyn9w7ng,SM,Sarah McRae,05:26 ,943,27:33
+#,29,497,54:27,F20 - 29,73,TORONTO,282 / 0,Female,1:03:51,False,rgyvp5e55a4pwr3b,SL,Shirley Lin,05:26 ,944,27:31
+#,32,1353,54:28,F30 - 39,106,TORONTO,283 / 0,Female,57:44,False,vjwrquymwmu9s79t,PS,Paloma Saraiva Jewell,05:26 ,945,27:09
+#,37,602,54:28,F30 - 39,107,TORONTO,284 / 0,Female,1:03:52,False,7p6qf3h6x9dqhy6y,JS,Joyce Siu,05:26 ,946,27:38
+#,31,704,54:29,M30 - 39,254,TORONTO,658 / 0,Male,1:00:47,False,ktj49teqd6ywzsnt,JA,Josh Addis,05:26 ,947,27:19
+#,34,74,54:31,M30 - 39,255,TORONTO,659 / 0,Male,1:03:53,False,thvye924wmjmcy4x,MF,Meysam Farashahi,05:27 ,948,27:39
+#,31,1291,54:32,M30 - 39,256,MISSISSAUGA,660 / 0,Male,1:03:57,False,6m6scu3fvwvdf2cc,SM,Shahid Mawji,05:27 ,949,27:57
+#,24,1639,54:33,M20 - 29,168,TORONTO,661 / 0,Male,1:03:48,False,t9tcd24uxxju6dcj,SH,Simon Holliday,05:27 ,950,27:30
+#,30,740,54:36,F30 - 39,108,TORONTO,285 / 0,Female,1:04:06,False,djnzguxjxgz34tjy,IB,Isabel Burdett,05:27 ,951,28:00
+#,30,1130,54:36,F30 - 39,109,KITCHENER,286 / 0,Female,1:00:53,False,39u63cphf6tr3vmp,JB,Jessie Bulpitt,05:27 ,952,26:43
+#,39,2561,54:36,F30 - 39,110,TORONTO,287 / 0,Female,1:07:06,False,z6psweejwszd95p5,MC,Megan Couch,05:27 ,953,27:39
+#,38,1171,54:36,M30 - 39,257,TORONTO,662 / 0,Male,1:03:45,False,vp3k3kc6mss5v3sa,KE,Kevin Edmonson,05:27 ,954,27:24
+#,33,1681,54:38,F30 - 39,111,TORONTO,288 / 0,Female,1:03:56,False,29h4yhvddwawq4as,ML,Mae Ledesma,05:27 ,955,27:22
+#,37,1265,54:38,F30 - 39,112,TORONTO,289 / 0,Female,1:03:51,False,3rmpjbwgn4hg6y6q,SL,Sungsoo Lee,05:27 ,956,27:27
+#,30,2013,54:40,F30 - 39,113,YORK,290 / 0,Female,1:09:47,False,qc7juwffw5drdkps,HM,Hanna Marshall,05:27 ,957,27:34
+#,51,316,54:40,F50 - 59,18,BRAMPTON,291 / 0,Female,58:29,False,vcxk5nqq3za2hkq2,RA,Rihab Ayoub,05:27 ,958,27:53
+#,44,732,54:41,F40 - 49,64,TORONTO,292 / 0,Female,1:01:00,False,dmxrva6sg9snzfc3,EB,Emma Brejak,05:28 ,959,27:20
+#,45,1302,54:41,F40 - 49,65,TORONTO,293 / 0,Female,1:03:47,False,dzrashmsuqmdykm4,CM,Claire McNabb,05:28 ,960,27:11
+#,34,745,54:41,M30 - 39,258,TORONTO,663 / 0,Male,1:04:09,False,g44m3qmnebnchnfg,JC,Jimmy Cao,05:28 ,961,27:13
+#,40,1011,54:42,F40 - 49,66,TORONTO,294 / 0,Female,1:01:18,False,u2cmbwy4u7kee7ev,SS,Sonja Stefanovic,05:28 ,962,27:06
+#,38,1926,54:42,F30 - 39,114,TORONTOON,295 / 0,Female,1:00:53,False,cd7n6fy2267h4q2w,NC,Neesha Celetti,05:28 ,963,26:32
+#,49,437,54:43,M40 - 49,138,TORONTO,664 / 0,Male,1:03:48,False,dfhv2my5qzf2n7kx,NH,Neil Harris,05:28 ,964,27:58
+#,33,1284,54:46,F30 - 39,115,TORONTO,296 / 0,Female,1:03:54,False,sgx93ufncbepr5ux,SL,Sophie Lurz,05:28 ,965,26:53
+#,37,2345,54:46,M30 - 39,259,ST. CATHARINES,665 / 0,Male,1:10:04,False,wg4vm5pagmbdfvqd,DR,Derek Rauwerda,05:28 ,966,28:23
+#,30,558,54:46,F30 - 39,116,TORONTO,297 / 0,Female,1:03:54,False,t5xn6tjgjc4axuhc,LB,Luisa Benavides,05:28 ,967,26:53
+#,28,911,54:50,M20 - 29,169,TORONTO,666 / 0,Male,1:01:35,False,67cfhuq3zfn6pdy6,MM,Matt McMeekin,05:28 ,968,26:18
+#,43,937,54:53,M40 - 49,139,TORONTO,667 / 0,Male,1:01:06,False,d4exwb6pvtfvza7v,JO,Jeff Ohearn Davies,05:29 ,969,27:19
+#,23,1643,54:55,F20 - 29,74,TORONTO,298 / 0,Female,58:23,False,qx2qmuwqhh4dvs9j,CI,Carla Mariana Ibanez Rojas,05:29 ,970,27:50
+#,42,473,54:56,M40 - 49,140,TORONTO,668 / 0,Male,58:18,False,y92qzzqcg65xzzpc,MK,Michael Klizs,05:29 ,971,26:33
+#,37,1518,54:56,M30 - 39,260,TORONTO,669 / 0,Male,1:04:05,False,4zp22mtfg6q56hg6,MB,Mike Baraban,05:29 ,972,27:01
+#,37,1696,54:56,F30 - 39,117,TORONTO,299 / 0,Female,1:04:06,False,dcd9r9ean3ghkk26,MM,Mary Mackay,05:29 ,973,27:00
+#,32,1584,54:57,F30 - 39,118,TORONTO,300 / 0,Female,1:07:31,False,jqevcbt77w633pxe,CD,Crystina Dang,05:29 ,974,28:24
+#,54,712,54:59,F50 - 59,19,TORONTO,301 / 0,Female,1:01:36,False,pmfquykeasvewfxu,KA,Kerri Anderson,05:29 ,975,27:38
+#,38,1722,55:00,F30 - 39,119,BRAMPTON,302 / 0,Female,1:04:28,False,uqadqdnzk9mjqqxa,SM,Shabaana Mohamed,05:29 ,976,27:43
+#,31,2277,55:01,M30 - 39,261,TORONTO,670 / 0,Male,1:10:34,False,vjrzx693dwxjnfum,LA,Lakshmanan Arumugam,05:30 ,977,27:13
+#,33,1364,55:02,M30 - 39,262,MARKHAM,671 / 0,Male,1:04:32,False,2szs6sjgzj5xedjj,AS,Anders So,05:30 ,978,26:59
+#,37,1762,55:07,F30 - 39,120,TORONTO,303 / 0,Female,1:01:57,False,tuhnz6m25995putg,JP,Jessica Pilkington,05:30 ,979,28:03
+#,33,1280,55:09,F30 - 39,121,WHITCHURCH-STOUFFVILLE,304 / 0,Female,1:04:38,False,t7ctbw3xdmd4t7q5,IL,Irene Lui,05:30 ,980,27:54
+#,40,1714,55:09,F40 - 49,67,TORONTO,305 / 0,Female,1:04:59,False,ze79f7xzf97umdbc,BM,Bethann McLaren,05:30 ,981,27:49
+#,42,836,55:10,M40 - 49,141,TORONTO,672 / 0,Male,1:04:11,False,bjezurkeueujxgp3,JH,Josh Henderson,05:30 ,982,26:32
+#,31,1009,55:10,F30 - 39,122,MISSISSAUGA,306 / 0,Female,1:01:11,False,kn7bs5hrkfn3z9mn,JS,Joanna Stasicki,05:30 ,983,27:41
+#,43,2530,55:11,F40 - 49,68,TORONTO,307 / 0,Female,1:01:50,False,4ynnbnnf6mqf7uhs,BM,Becca Mackey,05:31 ,984,28:07
+#,40,1554,55:12,M40 - 49,142,TORONTO,673 / 0,Male,1:07:40,False,w7jumchumrjfdyq9,JC,James Catsburg,05:31 ,985,28:53
+#,21,1782,55:12,F20 - 29,75,RICHMOND HILL,308 / 0,Female,1:07:22,False,f3kcp9dpvpgzzreq,CR,Carmela Romero,05:31 ,986,28:10
+#,20,931,55:12,M20 - 29,170,TORONTO,674 / 0,Male,1:01:29,False,e5zzakabe7je3w2v,TM,Tyler Mulhall,05:31 ,987,28:28
+#,29,651,55:13,M20 - 29,171,EAST YORK  TORONTO,675 / 0,Male,58:21,False,v75wyeankjuvu4ne,HY,Hanmin Yun,05:31 ,988,27:53
+#,26,564,55:13,F20 - 29,76,TORONTO,309 / 0,Female,1:07:47,False,tatgb9zytfjmuuqc,EW,Eliza Wallace,05:31 ,989,28:22
+#,41,1719,55:13,F40 - 49,69,ORANGRVILLE,310 / 0,Female,1:01:33,False,krfuv5tmjx7eybu5,KM,Krista Middlebrook,05:31 ,990,27:14
+#,40,1839,55:16,M40 - 49,143,NORTH YORK,676 / 0,Male,1:07:17,False,fqkaseyw2fhshnpj,DW,Daniel Weeks,05:31 ,991,27:58
+#,24,1270,55:17,M20 - 29,172,TORONTO,677 / 0,Male,1:04:57,False,vb44b2q34jvwyny2,JL,Junnan Li,05:31 ,992,27:52
+#,25,1014,55:20,M20 - 29,173,TORONTO,678 / 0,Male,1:07:57,False,3ehp3z3dp5y5duuz,DS,David Stone,05:31 ,993,28:10
+#,71,1242,55:20,M70 - 79,3,TORONTO,679 / 0,Male,1:04:21,True,cbwpcy5nyv6j4wwz,IK,Ian Kilvert,05:31 ,994,27:30
+#,32,2502,55:24,F30 - 39,123,TORONTO,311 / 0,Female,1:02:05,False,drg2dyamdnchv7mu,MA,Mansi Arora,05:32 ,995,27:39
+#,50,1227,55:24,F50 - 59,20,TORONTO,312 / 0,Female,1:05:00,False,sps9eumsvutqyut9,MI,Michelle Isac,05:32 ,996,28:22
+#,33,1638,55:26,M30 - 39,263,TORONTO,680 / 0,Male,1:08:03,False,m9rch9yewfcufcvb,GH,Gavin Hogan,05:32 ,997,28:17
+#,40,1373,55:26,M40 - 49,144,NIAGARA-ON-THE-LAKE,681 / 0,Male,1:04:42,False,j5d9trfpgrh3x4cb,BT,Brandon Tataryn,05:32 ,998,28:28
+#,21,1645,55:27,M20 - 29,174,TORONTO,682 / 0,Male,1:04:40,False,2w7yj4n2xs9yz777,WJ,Wiass Jan,05:32 ,999,26:50
+#,27,2093,55:28,F20 - 29,77,TORONTO,313 / 0,Female,1:10:52,False,etmahxek3ujf7hyn,VT,Victoria Turow,05:32 ,1000,29:14
